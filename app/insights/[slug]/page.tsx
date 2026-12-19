@@ -131,6 +131,8 @@ export default function ArticleDetailPage({ params }: Props) {
     : `https://deepanshu.kainthola.com${rawImage.startsWith("/") ? "" : "/"}${rawImage}`;
   const imageAlt = art.imageAlt || art.title;
 
+  const publishedIso = /^\d{4}-\d{2}-\d{2}$/.test(art.date || "") ? art.date : "2026-10-01";
+
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -142,7 +144,8 @@ export default function ArticleDetailPage({ params }: Props) {
       name: profile.name,
       url: "https://deepanshu.kainthola.com",
     },
-    datePublished: "2026-10-01",
+    datePublished: publishedIso,
+    dateModified: publishedIso,
     publisher: {
       "@type": "Person",
       name: profile.name,
@@ -369,6 +372,57 @@ export default function ArticleDetailPage({ params }: Props) {
                   {sec.paragraphs?.map((p: string, pIdx: number) => (
                     <FormattedParagraph key={pIdx} text={p} />
                   ))}
+                  {sec.image?.src && (
+                    <figure className="my-6 rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-700/80 bg-gray-50 dark:bg-[#16181C] shadow-md">
+                      <img
+                        src={sec.image.src}
+                        alt={sec.image.alt}
+                        className="w-full h-auto block"
+                        loading="lazy"
+                      />
+                      {sec.image.caption && (
+                        <figcaption className="px-4 py-3 text-xs sm:text-sm text-gray-600 dark:text-gray-400 border-t border-gray-200 dark:border-gray-800">
+                          {sec.image.caption}
+                        </figcaption>
+                      )}
+                    </figure>
+                  )}
+                  {sec.table && sec.table.headers?.length > 0 && (
+                    <div className="my-6 space-y-2">
+                      <div className="overflow-x-auto rounded-2xl border border-gray-200 dark:border-gray-700/80 shadow-sm">
+                        <table className="w-full text-left text-sm border-collapse">
+                          <thead>
+                            <tr className="bg-gray-100 dark:bg-[#16181C] text-gray-900 dark:text-white border-b border-gray-200 dark:border-gray-700">
+                              {sec.table.headers.map((header: string, hIdx: number) => (
+                                <th key={hIdx} className="px-4 py-3 font-bold whitespace-nowrap">
+                                  {header}
+                                </th>
+                              ))}
+                            </tr>
+                          </thead>
+                          <tbody className="divide-y divide-gray-200 dark:divide-gray-800 bg-white dark:bg-[#1E2125]">
+                            {sec.table.rows?.map((row: string[], rIdx: number) => (
+                              <tr key={rIdx} className="hover:bg-gray-50 dark:hover:bg-[#25282D] transition-colors">
+                                {row.map((cell: string, cIdx: number) => (
+                                  <td
+                                    key={cIdx}
+                                    className={`px-4 py-3 align-top ${cIdx === 0 ? "font-semibold text-gray-900 dark:text-white whitespace-nowrap" : "text-gray-700 dark:text-gray-300"}`}
+                                  >
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                      {sec.table.note && (
+                        <p className="text-xs text-gray-500 dark:text-gray-400 italic">
+                          {sec.table.note}
+                        </p>
+                      )}
+                    </div>
+                  )}
                 </section>
               ))
             ) : art.content && art.content.length > 0 ? (

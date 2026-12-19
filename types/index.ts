@@ -185,6 +185,16 @@ export interface ArticleSection {
   id?: string;
   heading: string;
   paragraphs: string[];
+  image?: {
+    src: string;
+    alt: string;
+    caption?: string;
+  };
+  table?: {
+    headers: string[];
+    rows: string[][];
+    note?: string;
+  };
 }
 
 export interface AffiliateCard {
