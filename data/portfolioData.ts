@@ -1971,155 +1971,176 @@ export const articlesData: ArticleItem[] = [
   {
   "id": "facebook-link-posting-limit-india-meta-one",
   "slug": "facebook-link-posting-limit-india-meta-one",
-  "title": "Facebook Link Posting Limit in India: Why My Page Showed 8 Links (And the Real Meta One Numbers)",
+  "title": "Facebook Link Posting Limit in India: 8 Free Links a Month and the Official Meta One Rules",
   "category": "SOCIAL MEDIA STRATEGY",
   "readTime": "6 min read",
   "date": "2026-12-19",
-  "excerpt": "While publishing a job alert on Just Job's Facebook Page, Meta blocked the post after 8 external links. Here is what Meta One actually allows in India, the real rupee pricing, what counts toward the limit, and how marketers should respond.",
+  "excerpt": "Meta's official Help Centre now lists 8 free organic link posts, Reels, or comments per month on affected Facebook Pages, scaling to 16, 24, 48, and unlimited with Meta One. Here are the verified rules, reset dates, exemptions, and what Indian marketers should do.",
   "gradient": "from-sky-700 via-blue-800 to-slate-900",
-  "image": "/images/insights/facebook-link-posting-limit-india-meta-one-8-links.jpg",
-  "imageAlt": "Meta One popup on Just Job Facebook Page showing You've used all 8 of your Facebook links this month in India",
-  "quote": "If your business depends on daily links from Facebook, this update stops being a social media annoyance and becomes a real budget decision.",
+  "image": "/images/insights/facebook-external-link-posting-limit-india-meta-one.webp",
+  "imageAlt": "Facebook external link posting limit in India, showing the monthly link restriction and Meta One subscription prompt",
+  "quote": "Most blogs online still quote Meta's old 2-link test. Meta's own Help Centre now confirms 8 free monthly links on affected Pages, and 16 to unlimited with Meta One.",
   "toc": [
     {
-      "id": "what-happened-on-just-job",
-      "label": "1. What Happened When I Tried to Publish"
+      "id": "quick-answer-what-changed",
+      "label": "1. The Short Answer: How Many Links Facebook Allows"
     },
     {
-      "id": "official-meta-one-numbers-india",
-      "label": "2. The Real Meta One Tiers and Link Limits in India"
-    },
-    {
-      "id": "why-2-vs-8-links",
-      "label": "3. Why Some Pages See 2 Links and Ours Saw 8"
+      "id": "official-meta-one-link-limits",
+      "label": "2. Official Meta One Link Limits and Pricing"
     },
     {
       "id": "what-counts-and-exemptions",
-      "label": "4. What Counts Toward the Limit (And What Does Not)"
+      "label": "3. What Counts Toward the Limit (And What Does Not)"
     },
     {
-      "id": "how-to-decide-pay-or-adapt",
-      "label": "5. Should You Pay for Meta One or Adapt Your Plan?"
+      "id": "reset-rules-and-link-features",
+      "label": "4. When Limits Reset and Link Features You Still Get"
+    },
+    {
+      "id": "why-blogs-still-say-2-links",
+      "label": "5. Why Older Articles Still Say 2 Links a Month"
+    },
+    {
+      "id": "what-indian-marketers-should-do",
+      "label": "6. Pay for Meta One or Adjust Your Plan?"
     },
     {
       "id": "frequently-asked-questions",
-      "label": "6. Common Questions About Facebook Link Limits"
+      "label": "7. Frequently Asked Questions"
     }
   ],
   "sections": [
     {
-      "id": "what-happened-on-just-job",
-      "heading": "What Happened When I Tried to Publish",
+      "id": "quick-answer-what-changed",
+      "heading": "The Short Answer: How Many Links Facebook Allows",
       "paragraphs": [
-        "On December 19, 2026, I went to publish a regular Hindi job alert on the [Just Job Facebook Page](https://www.facebook.com/JustjobOfficial) that I manage. It was a straightforward listing for a NAPS Trainee role in Renukoot, Uttar Pradesh, aimed at ITI candidates earning ₹12,500 a month. A candidate seeing that post needs one basic thing: a link to apply.",
-        "Before the post went live, Facebook stopped me with a popup titled Get more from links with Meta One. The exact line read: \"You've used all 8 of your Facebook links this month.\"",
-        "Right underneath, Meta added a clear note explaining the rule: \"Link limits apply to reels, posts and comments that you create. Links to supported affiliates and Meta technologies remain unlimited.\" The only two buttons were Get Meta One and Delete link.",
-        "With 12 days still left in December, an eight-link cap is a real problem for a page that shares job openings regularly. If you are reading news articles claiming every free Facebook Page in India gets only 2 links a month, this screenshot shows the situation on the ground is not that uniform."
+        "Under Meta's current official policy, affected Facebook Pages with no paid subscription get **8 organic posts, Reels, or comments with external links each month**. With a paid [Meta One](https://about.fb.com/news/2026/09/introducing-meta-one-a-subscription-service-with-more-features-and-ai-to-create-connect-and-stand-out/) plan, that monthly cap rises to 16 (Essential), 24 (Advanced), 48 (Expert), or unlimited (Max), according to the [official Facebook Help Centre page on organic link limits](https://www.facebook.com/help/1929252614431792). Posts, Reels, and comments without links stay unlimited whether you pay or not.",
+        "I ran into this firsthand on December 19, 2026, while trying to publish a Hindi job alert on the [Just Job Facebook Page](https://www.facebook.com/JustjobOfficial) that I manage. It was a regular opening for a NAPS Trainee role in Renukoot, Uttar Pradesh, for ITI candidates earning ₹12,500 a month. Before the post could go live, Facebook blocked it with a Meta One popup saying: \"You've used all 8 of your Facebook links this month.\"",
+        "With 12 days still left in December, an 8-link allowance runs out fast for a page that shares job openings every day. Still, it is important to note Meta's own disclaimer at the top of the Help Centre page: these limits may not apply to every Page right now."
       ],
       "image": {
         "src": "/images/insights/facebook-link-posting-limit-india-meta-one-8-links.jpg",
-        "alt": "Meta One popup on Just Job Facebook Page saying You've used all 8 of your Facebook links this month",
-        "caption": "Screenshot taken while trying to post a Hindi job alert on the Just Job Facebook Page (facebook.com/JustjobOfficial) in December 2026."
+        "alt": "Meta One prompt on Just Job Facebook Page showing You've used all 8 of your Facebook links this month",
+        "caption": "Real popup shown on December 19, 2026 while publishing a Hindi job alert on the Just Job Facebook Page (facebook.com/JustjobOfficial)."
       }
     },
     {
-      "id": "official-meta-one-numbers-india",
-      "heading": "The Real Meta One Tiers and Link Limits in India",
+      "id": "official-meta-one-link-limits",
+      "heading": "Official Meta One Link Limits and Pricing",
       "paragraphs": [
-        "Meta started testing monthly link caps on Facebook Pages and Professional Mode profiles back in late 2025, as [TechCrunch reported in December 2025](https://techcrunch.com/2025/12/17/facebook-is-testing-a-link-posting-limit-for-professional-accounts-and-pages/). In September 2026, Meta officially rolled out [Meta One](https://about.fb.com/news/2026/09/introducing-meta-one-a-subscription-service-with-more-features-and-ai-to-create-connect-and-stand-out/), its optional subscription layer across Facebook, Instagram, WhatsApp, and Meta AI.",
-        "The core apps stay free for regular users. For creators and businesses in India, Meta One is split into four paid tiers, with India pricing covered by [The Indian Express](https://indianexpress.com/article/technology/tech-news-technology/meta-one-subscription-service-features-ai-creators-businesses-10255554/) and other Indian tech outlets. Here is how the reported monthly limits line up with each plan."
+        "Meta lists the exact monthly external link allowances on its [Help Centre page](https://www.facebook.com/help/1929252614431792) in USD and notes that prices vary by region. In India, Meta One launched in September 2026, with INR tier pricing reported by [The Indian Express](https://indianexpress.com/article/technology/tech-news-technology/meta-one-subscription-service-features-ai-creators-businesses-10255554/) and other Indian tech publications. Here is the complete breakdown side by side."
       ],
       "table": {
         "headers": [
           "Plan",
-          "India Price / Month",
-          "US Baseline / Month",
-          "Facebook External Link Limit"
+          "Monthly Links (Official)",
+          "Reported India Price / Mo",
+          "Official US Price / Mo",
+          "Reset Schedule"
         ],
         "rows": [
           [
-            "Free (no subscription)",
+            "No subscription (Free)",
+            "8 links",
             "₹0",
             "$0",
-            "2 links / month (some accounts see different test limits like 8)"
+            "1st of each month"
           ],
           [
             "Meta One Essential",
+            "16 links",
             "₹639",
             "$14.99",
-            "2 links / month (adds verification, does not raise the cap)"
+            "Monthly billing renewal date"
           ],
           [
             "Meta One Advanced",
+            "24 links",
             "₹2,099",
             "$49.99",
-            "8 links / month"
+            "Monthly billing renewal date"
           ],
           [
             "Meta One Expert",
+            "48 links",
             "₹6,399",
             "$149.00",
-            "20 links / month*"
+            "Monthly billing renewal date"
           ],
           [
             "Meta One Max",
+            "Unlimited",
             "₹20,990",
             "$499.00",
-            "Unlimited"
+            "No monthly cap"
           ]
         ],
-        "note": "*Check your own Meta Business Suite or app screen before buying. Some Meta documentation lists 16 combined clickable links in posts and Reels on certain Expert configurations, and prices can vary slightly by platform (web vs mobile app store)."
+        "note": "Link limits come directly from Meta's Help Centre (facebook.com/help/1929252614431792). Meta lists USD prices officially and states regional pricing may vary; check your Facebook app or Meta Business Suite for the exact INR amount billed to your account."
       }
-    },
-    {
-      "id": "why-2-vs-8-links",
-      "heading": "Why Some Pages See 2 Links and Ours Saw 8",
-      "paragraphs": [
-        "This is the part many online posts skip, so it is worth being straight about it. The popup on Just Job showed a **Get Meta One** button, which means the page was not on a paid Meta One plan when it hit the wall. Still, it received 8 links for the month instead of the 2-link limit widely reported elsewhere.",
-        "There is no single public page in the [Meta Help Center](https://www.facebook.com/help/) confirming one fixed free quota for every country and every account. Meta rolls out changes in batches and adjusts test thresholds by region, account category, and page history. On top of that, people often mix up two different limits: the monthly count for pasting external URLs on Facebook Pages, and the separate quota for adding clickable link buttons inside Instagram posts and Reels on paid Meta One plans.",
-        "So do not plan your calendar around someone else's blog number. Before committing to a strategy, check what your own page shows inside Meta Business Suite or when you draft a post with an outside link."
-      ]
     },
     {
       "id": "what-counts-and-exemptions",
       "heading": "What Counts Toward the Limit (And What Does Not)",
       "paragraphs": [
-        "If you read the Meta One popup line by line alongside Meta's published documentation, the rules are fairly clear. The old habit of posting a clean photo and dropping the website link in the first comment no longer protects your quota.",
-        "**What uses up your monthly allowance:** External website links pointing away from Meta inside organic Facebook posts, Reels, or comments that you create on an affected Page or Professional Mode profile. This includes blog links, job application pages, product pages, and registration forms. Unused links do not carry over to the next month.",
-        "**What stays unlimited or exempt:** Links to Meta's own apps (Facebook, Instagram, Threads, and WhatsApp), links inside paid ads, Meta commerce catalog product links, and officially supported affiliate links. Standard personal profiles that do not use Professional Mode, and Facebook Groups, have generally stayed outside this Page cap.",
-        "One small detail worth knowing: adding an extra link in the comments under a post that already used one of your allowed link slots is different from putting a link under a link-free post. Always verify the live counter before hitting publish, especially if you manage multiple pages."
+        "Many marketers still assume putting a link in the first comment avoids limits. On Pages where this rule is active, it does not. Here is the exact rule straight from Meta's Help Centre:",
+        "**What counts toward your monthly allowance:** Any external link inside an organic Facebook Page post, Reel, or comment that you publish. One helpful detail for video creators: if you place a link in both a Reel's caption and its \"Add a link\" field, Meta counts that as **one link**, not two.",
+        "**What does NOT count toward your limit:** Meta explicitly lists four exemptions on its Help Centre page:",
+        "1. Additional links posted in the comments under a post that already includes a link.",
+        "2. Links pointing to Meta technologies, including Facebook, Instagram, WhatsApp, and Threads.",
+        "3. Links for affiliate partners connected through Facebook's official affiliate partnerships.",
+        "4. Links used inside paid ads.",
+        "Regular text posts, image posts, Reels, and comments that do not contain an external link remain completely unlimited."
       ]
     },
     {
-      "id": "how-to-decide-pay-or-adapt",
-      "heading": "Should You Pay for Meta One or Adapt Your Plan?",
+      "id": "reset-rules-and-link-features",
+      "heading": "When Limits Reset and Link Features You Still Get",
       "paragraphs": [
-        "When you step back from Facebook alone, this fits a pattern I wrote about earlier in [my Digital Marketing Trends 2027 breakdown](https://deepanshu.kainthola.com/insights/digital-marketing-trends-2027). Organic reach fell years ago. Direct messaging on WhatsApp Business moved to per-message pricing. Now even organic outbound links on Facebook are being metered. Social media is rented land, and the rent keeps rising.",
-        "Instead of chasing temporary loopholes, I look at it as a simple return-on-cost decision based on the type of brand you run.",
-        "**1. Solo creators and low-volume pages:** Do not pay just out of frustration. If you publish two to eight important links a month, save those slots for your main launch, offer, or flagship article. Keep regular updates native on Facebook and guide people to your website link in the Page bio or Action Button.",
-        "**2. Local retail, clinics, and service brands:** If Facebook consistently sends real inquiries, bookings, or store footfall, ₹2,099/month for Meta One Advanced is easy to justify against even one or two converted customers. Also note that Story link stickers and direct Messenger replies have stayed outside the regular feed-post cap for most accounts, so you can combine those with paid boosts when a launch truly matters.",
-        "**3. Job portals, publishers, and daily-link pages:** Pages like Just Job feel the pinch first because every post is meant to send someone straight to an external application form. Paying ₹6,399/month (Expert) or ₹20,990/month (Max) only makes sense if you compare that flat fee directly against your paid cost per click. If ₹20,990 buys far more qualified clicks through organic reach than an ad budget would, it pays for itself. If organic reach on your Page is already weak, putting that same ₹20,990 into targeted ads, Google Search visibility, and [owned audience channels](https://deepanshu.kainthola.com/insights/human-first-marketing-ai-ad-backlash-2027) like email lists or direct search traffic usually gives better long-term control.",
-        "In our own [Employ India Connect webinar campaign](https://deepanshu.kainthola.com/case-studies/employ-india-connect-webinar), we learned how much stronger direct reminders perform compared to hoping people spot a link in a crowded feed. A short, direct path to an owned list beats renting attention from an algorithm every month."
+        "How your counter resets depends on whether you pay for Meta One. Without a Meta One plan, your 8-link allowance resets on the **1st of each calendar month**. With a Meta One plan, it resets monthly on your **subscription renewal date**. In both cases, **unused links do not carry over** to the next month.",
+        "When you do use one of your monthly link slots on an organic Page post, Meta also highlights two built-in controls that still work:",
+        "**Custom link preview image:** You can upload an image from your camera roll instead of accepting the auto-pulled thumbnail from your website.",
+        "**Call-to-action button:** You can attach a dedicated button to the post that sends readers directly to your chosen destination."
+      ]
+    },
+    {
+      "id": "why-blogs-still-say-2-links",
+      "heading": "Why Older Articles Still Say 2 Links a Month",
+      "paragraphs": [
+        "If you search Google for Facebook's link limit, you will still find dozens of articles saying free Pages only get 2 links a month. That confusion comes from [TechCrunch's December 2025 report](https://techcrunch.com/2025/12/17/facebook-is-testing-a-link-posting-limit-for-professional-accounts-and-pages/), which covered an early test restricting unverified professional accounts and Pages to 2 link posts per month.",
+        "Meta later updated the structure under Meta One, and its live Help Centre page now clearly states **8 free links** (not 2), **16 on Essential**, **24 on Advanced**, **48 on Expert**, and **Unlimited on Max**. Before locking your content calendar or telling a client they only have 2 links, verify the live counter inside your own Page composer."
+      ]
+    },
+    {
+      "id": "what-indian-marketers-should-do",
+      "heading": "Pay for Meta One or Adjust Your Plan?",
+      "paragraphs": [
+        "Step back for a minute and look at the bigger picture I covered in [Digital Marketing Trends 2027](https://deepanshu.kainthola.com/insights/digital-marketing-trends-2027). Organic reach fell years ago. Direct business messaging moved to per-message pricing. Now outbound links on Facebook Pages have a monthly meter. Social platforms are rented space, and the terms keep tightening.",
+        "Here is how I would make the call depending on the kind of Page you run:",
+        "**Pages posting 8 links or fewer a month:** Stay on the free tier. Save those 8 slots for your most important landing pages, offers, or flagship blog posts. Use link-free posts for regular engagement and keep your main website URL in your Page bio or action button. Also make use of the exemption: if a post already uses a link slot, put related extra links in the comments under that same post instead of wasting a new slot on a separate post.",
+        "**Small businesses and active brand Pages (9 to 24 links a month):** If you need slightly more than 8 links, **Meta One Essential (₹639/mo for 16 links)** or **Advanced (₹2,099/mo for 24 links)** is far easier to justify than paying per click for every visit—especially if those organic links still bring genuine inquiries, store visits, or registrations.",
+        "**Job portals, news sites, and high-volume publishers (48+ links a month):** Pages like Just Job feel this hardest because nearly every post points to an external form or job listing. Compare **Meta One Expert (₹6,399/mo for 48 links)** or **Max (₹20,990/mo for unlimited links)** directly against your actual paid cost per click. If organic reach on your Page is already weak, spending ₹20,990 on search ads, SEO, and [owned audience channels](https://deepanshu.kainthola.com/insights/human-first-marketing-ai-ad-backlash-2027) that no algorithm can meter will usually deliver stronger long-term returns."
       ]
     },
     {
       "id": "frequently-asked-questions",
-      "heading": "Common Questions About Facebook Link Limits",
+      "heading": "Frequently Asked Questions",
       "paragraphs": [
-        "**Q: How many external links can I post on Facebook per month in India?** It depends on what Meta has assigned to your account. Free accounts caught in the rollout commonly see 2 organic links per month, while our unsubscribed Just Job Facebook Page saw 8 links per month. Paid Meta One plans raise the limit from 2 (Essential) to 8 (Advanced), 16 to 20 (Expert, depending on configuration), and unlimited (Max).",
-        "**Q: Does putting a link in the first comment count toward the Facebook link limit?** Yes. Meta's own popup clearly states that link limits apply to Reels, posts, and comments that you create.",
-        "**Q: Does Meta One Essential (₹639/month) increase the Facebook link limit?** No. Essential focuses on verification and basic tools, and keeps the standard 2-link limit on capped Pages. Higher link limits start at Meta One Advanced (₹2,099/month).",
-        "**Q: Do unused monthly links roll over to next month?** No. Your monthly link count resets every month and unused slots disappear.",
-        "**Q: Do Instagram, WhatsApp, or paid ad links count?** No. Links pointing to Meta's own apps (Facebook, Instagram, WhatsApp, Threads), supported affiliate links, and paid advertisements do not count against your organic link allowance."
+        "**Q: How many free external links can a Facebook Page post per month?** On Pages where Meta's limit applies, Meta's official Help Centre lists 8 organic posts, Reels, or comments with external links per month without a subscription. Posts without links remain unlimited.",
+        "**Q: What are the Facebook link limits on Meta One plans?** According to Meta's Help Centre, Meta One Essential gives 16 links per month, Advanced gives 24, Expert gives 48, and Max gives unlimited links per month.",
+        "**Q: Does putting an external link in the first comment count toward the limit?** Yes. Putting a link in a comment on a link-free post counts toward your monthly limit. However, adding extra links in the comments of a post that already contains a link does not count again.",
+        "**Q: If I add a link to both a Reel caption and the Add a link button, does it count as two links?** No. Meta confirms that a Reel with a link in both the caption and Add a link counts as one link toward your monthly total.",
+        "**Q: When does the Facebook link limit reset, and do unused links roll over?** For free Pages, the limit resets on the 1st of each month. For Meta One subscribers, it resets monthly on the billing renewal date. Unused links never carry over to the next month.",
+        "**Q: Which links are exempt from the Facebook link limit?** Links to Meta apps (Facebook, Instagram, WhatsApp, and Threads), links for affiliate partners connected through Facebook's official affiliate partnerships, links in paid ads, and additional comment links on a post that already has a link do not count."
       ]
     }
   ],
   "takeaways": [
-    "Meta's link limit rollout is not identical across every free Page in India: while 2 links/month is widely reported, our unsubscribed Just Job Page hit an 8-link monthly cap in December 2026.",
-    "The popup confirms directly from Meta's UI that limits apply to organic Reels, posts, and comments—so dropping a link in the first comment still counts.",
-    "Meta One Essential (₹639/mo) does not raise the Facebook link cap; higher allowances start with Advanced (₹2,099/mo), Expert (₹6,399/mo), and Max (₹20,990/mo).",
-    "Links to Meta platforms (Instagram, WhatsApp, Threads), supported affiliate links, and paid ads remain exempt.",
-    "Treat the fee like a channel cost: compare ₹2,099 to ₹20,990/mo directly against paid CPC and invest long-term effort into SEO and owned channels you actually control."
+    "Meta's official Help Centre confirms 8 free organic link posts, Reels, or comments per month on affected Facebook Pages—not the older 2-link test figure quoted by many blogs.",
+    "Meta One raises the monthly cap to 16 (Essential, ₹639/mo reported in India), 24 (Advanced, ₹2,099/mo), 48 (Expert, ₹6,399/mo), and Unlimited (Max, ₹20,990/mo). Meta shows USD officially and notes prices vary by region.",
+    "Links in comments count on link-free posts, while a Reel using both caption and Add a link counts as one link. Extra links in comments under a post that already has a link do not count again.",
+    "Links to Facebook, Instagram, WhatsApp, and Threads, official Facebook affiliate partner links, and paid ads stay exempt; link-free posts stay unlimited.",
+    "Limits reset on the 1st of each month (free) or on your renewal date (Meta One), and unused links never carry over."
   ]
 },
   {
