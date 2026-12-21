@@ -29,16 +29,16 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   title: {
-    default: "Deepanshu Kainthola — Integrated Marketing & Brand Growth Manager",
+    default: "Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional",
     template: "%s | Deepanshu Kainthola",
   },
   description:
-    "Portfolio of Deepanshu Kainthola — Integrated marketing and brand growth professional with 7.7 Years Exp. across marketing strategy, brand strategy, SEO, content architecture, employer branding, retail launches, and video production.",
+    "Portfolio of Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional combining marketing strategy, brand building, digital growth, content, SEO, employer branding, and creative execution across 12+ brands.",
   keywords: [
     "Deepanshu Kainthola",
-    "Integrated Marketing Manager",
-    "Brand Growth Manager",
+    "Integrated Marketing & Brand Growth Professional",
     "Marketing Manager",
+    "Senior Marketing Manager",
     "Marketing Strategy",
     "Brand Strategy",
     "SEO and Content Strategy",
@@ -65,23 +65,23 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://deepanshu.kainthola.com",
-    title: "Deepanshu Kainthola — Integrated Marketing & Brand Growth Manager",
+    title: "Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional",
     description:
-      "7.7 Years Exp. combining marketing strategy, brand building, SEO, content architecture, employer branding, retail launches, and video production across 12+ enterprise brands.",
+      "Integrated Marketing & Brand Growth Professional combining marketing strategy, brand building, digital growth, content, SEO, and creative execution across 12+ brands.",
     siteName: "Deepanshu Kainthola",
     images: [
       {
         url: "/images/deepanshu.webp",
         width: 1200,
         height: 630,
-        alt: "Deepanshu Kainthola — Integrated Marketing & Brand Growth Manager",
+        alt: "Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Deepanshu Kainthola — Integrated Marketing & Brand Growth Manager",
-    description: "7.7 Years Exp. across marketing strategy, brand growth, SEO, employer branding, and integrated campaigns.",
+    title: "Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional",
+    description: "Marketing strategy, brand building, digital growth, content, SEO, and creative execution across 12+ brands.",
     images: ["/images/deepanshu.webp"],
   },
 };

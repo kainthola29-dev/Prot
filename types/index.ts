@@ -173,6 +173,7 @@ export interface CaseStudyItem {
     results: string[];
     lessons: string[];
     businessImpact: string;
+    verificationNote?: string;
   };
 }
 

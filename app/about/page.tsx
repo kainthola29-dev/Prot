@@ -37,22 +37,22 @@ import {
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Deepanshu Kainthola — Career Journey & Strategic Marketing",
-  description: "Learn about Deepanshu Kainthola's 7.7 Years Exp. combining hands-on digital marketing execution with strategic MBA leadership across 12+ enterprise brands.",
+  title: "About Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional",
+  description: "Learn about Deepanshu Kainthola's background as an Integrated Marketing & Brand Growth Professional combining marketing strategy, brand building, SEO, content, and creative execution across 12+ brands.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     siteName: "Deepanshu Kainthola",
-    title: "About Deepanshu Kainthola — Integrated Marketing & Brand Growth",
-    description: "7.7 Years Exp. combining marketing strategy, brand building, SEO, content architecture, employer branding, and video production across 12+ enterprise brands.",
+    title: "About Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional",
+    description: "Integrated Marketing & Brand Growth Professional combining marketing strategy, brand building, digital growth, content, SEO, and creative execution across 12+ brands.",
     type: "profile",
     images: ["/images/deepanshu.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Deepanshu Kainthola — Integrated Marketing & Brand Growth",
-    description: "7.7 Years Exp. in integrated marketing strategy, brand growth, SEO, and corporate communications.",
+    title: "About Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional",
+    description: "Integrated marketing strategy, brand growth, SEO, employer branding, and corporate communications across 12+ brands.",
     images: ["/images/deepanshu.webp"],
   },
 };
@@ -167,21 +167,21 @@ export default function AboutPage() {
               <div className="relative w-full h-[380px] sm:h-[430px] rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800">
                 <Image
                   src="/images/deepanshu.webp"
-                  alt="Deepanshu Kainthola — Digital Marketing Manager"
+                  alt="Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional"
                   fill
                   priority
                   className="object-cover object-top"
                 />
               </div>
 
-              {/* Current Role Card */}
+              {/* Most Recent Role Card */}
               <div className="mt-4 p-3.5 rounded-xl bg-gray-50 dark:bg-[#1A1D21] border border-gray-200/60 dark:border-gray-800 flex items-center justify-between">
                 <div>
-                  <span className="text-[10px] uppercase font-bold tracking-wider text-gray-400 block">Current Leadership</span>
+                  <span className="text-[10px] uppercase font-bold tracking-wider text-gray-400 block">Most Recent Role</span>
                   <p className="text-sm font-bold text-gray-900 dark:text-white">Vision India Services</p>
                 </div>
-                <div className="px-2.5 py-1 rounded-md bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 text-xs font-bold">
-                  May 2025 – Present
+                <div className="px-2.5 py-1 rounded-md bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 text-xs font-bold">
+                  May 2025 – Prior Role
                 </div>
               </div>
             </div>
@@ -195,27 +195,27 @@ export default function AboutPage() {
           <div className="space-y-5">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-primary-50 dark:bg-primary-950/50 text-primary-700 dark:text-primary-300 border border-primary-200/60 dark:border-primary-800/60">
               <Sparkles className="w-3.5 h-3.5 text-primary-600" />
-              <span>EXECUTIVE BACKGROUND &amp; VISION</span>
+              <span>ABOUT &amp; BACKGROUND</span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl font-extrabold font-heading text-gray-900 dark:text-white tracking-tight leading-tight">
-              Connecting Content, Brand Narrative, and Measurable Business Growth
+              Integrated Marketing &amp; Brand Growth Professional
             </h1>
 
-            {/* Executive Pull-Quote */}
+            {/* Pull-Quote */}
             <div className="p-4 rounded-xl bg-primary-50/70 dark:bg-primary-950/30 border-l-4 border-primary-600 text-sm italic text-gray-800 dark:text-gray-200">
-              &ldquo;Marketing execution without business literacy is just tactical delivery. I bridge creative production with commercial frameworks to turn brand visibility into bottom-line revenue.&rdquo;
+              &ldquo;Good marketing connects strategy with real execution. Understanding both the business goal and the craft of production is how brand building turns into measurable growth.&rdquo;
             </div>
 
             <div className="space-y-4 text-sm sm:text-base text-gray-600 dark:text-gray-400 leading-relaxed">
               <p>
-                I am a marketing leader who combines <strong>7.7 Years of hands-on execution with strategic business thinking</strong>. My journey did not begin as an ivory-tower corporate theorist; it began in the trenches of digital media publishing, video editing suites, CMS portals, and rapid-fire content distribution.
+                I work across marketing strategy, brand building, digital growth, content, SEO, employer branding, and video production. My career started in hands-on publishing, editing suites, and newsroom deadlines rather than pure theory, which shapes how I plan and review campaigns today.
               </p>
               <p>
-                Starting at <em>The Sunday Headlines</em> (2016–2018) as Head of Media Production, I developed ruthless discipline around studio production and digital publishing. That foundation evolved through pivotal content and media leadership roles at Helios Educore, Tatsat Chronicle, Denvax, and as Video Producer at Meena Bazaar, before taking command of full-scope multi-brand marketing management at <strong>Vision India Services</strong>.
+                Beginning at <em>The Sunday Headlines</em> (2016–2018) as Head of Media Production, I learned how to ship consistent editorial and video work under tight schedules. From there, I led content, media, and brand campaigns at Helios Educore, Tatsat Chronicle, Denvax, and Meena Bazaar, before managing multi-brand marketing and corporate communications at <strong>Vision India Services</strong>.
               </p>
               <p>
-                Today, I oversee integrated digital marketing, corporate communications, employer branding, video direction, and multi-channel campaigns across <strong>12+ corporate brands</strong>. To deepen my commercial decision-making and P&amp;L literacy, I am pursuing my <strong>MBA at Jindal Global Business School</strong>.
+                Across these roles, I have worked on multi-channel acquisition, SEO, retail store launches, CSR storytelling, and internal/external communications across a dozen brands. Alongside work, I am pursuing an <strong>MBA at Jindal Global Business School</strong> to strengthen my grounding in business strategy and commercial decision-making.
               </p>
             </div>
 
@@ -700,11 +700,11 @@ export default function AboutPage() {
       <section className="rounded-3xl bg-gradient-to-r from-gray-900 via-[#1E242C] to-slate-900 text-white p-10 sm:p-14 text-center space-y-6 shadow-2xl relative overflow-hidden border border-gray-800">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-emerald-950/80 text-emerald-400 border border-emerald-800/80">
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-          <span>Open for Senior Marketing Roles (₹18–25 LPA)</span>
+          <span>Open to Marketing Manager and Senior Marketing opportunities.</span>
         </div>
 
         <h2 className="text-3xl sm:text-4xl font-extrabold font-heading text-white tracking-tight max-w-2xl mx-auto">
-          Looking for a Leader Who Combines Field Execution with Commercial Acumen?
+          Let&apos;s Discuss Marketing Strategy and Brand Growth
         </h2>
 
         <p className="text-gray-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">

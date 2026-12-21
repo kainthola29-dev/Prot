@@ -296,6 +296,11 @@ export default function CaseStudyDetailPage({ params }: Props) {
                 </li>
               ))}
             </ul>
+            {cs.sections.verificationNote && (
+              <p className="text-xs text-gray-600 dark:text-gray-400 pt-3 border-t border-primary-200/60 dark:border-primary-900/40 leading-relaxed">
+                {cs.sections.verificationNote}
+              </p>
+            )}
           </div>
 
           {/* 6. Lessons */}

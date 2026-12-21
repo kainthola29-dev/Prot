@@ -55,12 +55,7 @@ export default function HomePage() {
           "Integrated Campaigns",
           "AI and Digital Innovation",
           "Business Strategy"
-        ],
-        worksFor: {
-          "@type": "Organization",
-          name: profileData.primaryCompany,
-          url: profileData.companyUrl
-        }
+        ]
       },
       {
         "@type": "WebSite",
@@ -156,7 +151,7 @@ export default function HomePage() {
                   <div className="relative w-full h-[430px] sm:h-[480px] rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800">
                     <Image
                       src="/images/deepanshu.webp"
-                      alt="Deepanshu Kainthola — Integrated Marketing & Brand Growth Manager"
+                      alt="Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional"
                       fill
                       priority
                       className="object-cover object-top hover:scale-105 transition-transform duration-500"
@@ -171,14 +166,9 @@ export default function HomePage() {
                         Status
                       </p>
                       <p className="text-xs font-bold text-gray-900 dark:text-white">
-                        Open for Senior Roles
+                        Open to Senior Marketing Roles
                       </p>
                     </div>
-                  </div>
-
-                  {/* Experience Tag */}
-                  <div className="absolute -top-3 -right-3 bg-primary-600 text-white rounded-xl px-3.5 py-1.5 shadow-md text-xs font-bold font-heading">
-                    7.7 Years Exp.
                   </div>
 
                 </div>
@@ -585,7 +575,7 @@ export default function HomePage() {
         <div className="rounded-3xl bg-gradient-to-r from-gray-900 via-[#1E242C] to-slate-900 text-white p-10 sm:p-16 text-center space-y-6 shadow-2xl relative overflow-hidden border border-gray-800">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-emerald-950/80 text-emerald-400 border border-emerald-800/80">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-            <span>Open to Senior Marketing Leadership Roles</span>
+            <span>Open to Marketing Manager and Senior Marketing opportunities.</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading tracking-tight max-w-2xl mx-auto text-white">

@@ -47,22 +47,15 @@ export function InsightsFilter({ articles }: InsightsFilterProps) {
   const [currentPage, setCurrentPage] = useState(1);
   const containerRef = useRef<HTMLDivElement>(null);
 
-  const baseCategories = [
+  const categories = [
     "All",
-    "Marketing Strategy",
-    "Social Media Strategy",
-    "Production Gear & Studio Lab",
-    "Creative Direction",
-    "AI & Leadership",
+    "Marketing",
+    "Content & Media",
+    "SEO & Web",
+    "AI & Digital Innovation",
+    "Business & Leadership",
+    "Career & Personal Brand",
   ];
-
-  // Include any additional categories from articles without duplicating case-insensitively
-  const categories = [...baseCategories];
-  articles.forEach((a) => {
-    if (a.category && !categories.some((c) => c.toLowerCase() === a.category.toLowerCase())) {
-      categories.push(a.category);
-    }
-  });
 
   // Sort articles newest first
   const sortedArticles = [...articles].sort(

@@ -7,22 +7,22 @@ import { Briefcase, GraduationCap, Award, Sparkles, CheckCircle2, ShieldCheck, M
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Resume & CV — Deepanshu Kainthola | Integrated Marketing & Brand Growth",
-  description: "Curriculum Vitae and professional history of Deepanshu Kainthola. 7.7 Years Exp. in integrated marketing strategy, brand growth, SEO, employer branding, and corporate communications.",
+  title: "Resume & CV — Deepanshu Kainthola | Integrated Marketing & Brand Growth Professional",
+  description: "Curriculum Vitae and professional history of Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional with 7.7 Years Exp. across marketing strategy, brand building, SEO, employer branding, and creative execution.",
   alternates: {
     canonical: "/resume",
   },
   openGraph: {
     siteName: "Deepanshu Kainthola",
     title: "Deepanshu Kainthola — Resume & CV",
-    description: "Integrated Marketing & Brand Growth Manager with 7.7 Years Exp. across marketing strategy, SEO, employer branding, retail launches, and video production.",
+    description: "Integrated Marketing & Brand Growth Professional combining marketing strategy, brand building, digital growth, content, SEO, and creative execution across 12+ brands.",
     type: "profile",
     images: ["/images/deepanshu.webp"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Deepanshu Kainthola — Resume & CV",
-    description: "Integrated Marketing & Brand Growth Manager with 7.7 Years Exp. across 12+ enterprise brands.",
+    description: "Integrated Marketing & Brand Growth Professional with 7.7 Years Exp. across 12+ brands.",
     images: ["/images/deepanshu.webp"],
   },
 };
@@ -69,7 +69,7 @@ export default function ResumePage() {
             {profileData.name}
           </h1>
           <p className="text-sm font-semibold text-gray-700 dark:text-gray-300 mt-1">
-            Marketing and Communications | Employer Branding | Brand and Content Strategy
+            Integrated Marketing &amp; Brand Growth Professional
           </p>
           <div className="flex flex-wrap items-center gap-4 text-xs text-gray-500 dark:text-gray-400 mt-2">
             <span className="flex items-center gap-1">

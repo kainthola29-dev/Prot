@@ -480,7 +480,7 @@ export default function ProjectDetailPage({ params }: Props) {
               {overview.objective && (
                 <div className="rounded-2xl bg-white dark:bg-[#212428] border border-gray-100 dark:border-gray-800 p-6 shadow-inbio space-y-2">
                   <h3 className="text-base font-bold font-heading text-gray-900 dark:text-white">
-                    Primary Objective
+                    Business Objective
                   </h3>
                   <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
                     {overview.objective}
@@ -490,7 +490,7 @@ export default function ProjectDetailPage({ params }: Props) {
               {overview.role && (
                 <div className="rounded-2xl bg-white dark:bg-[#212428] border border-gray-100 dark:border-gray-800 p-6 shadow-inbio space-y-2">
                   <h3 className="text-base font-bold font-heading text-gray-900 dark:text-white">
-                    My Hands-On Role
+                    My Role &amp; Individual Contribution
                   </h3>
                   <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
                     {overview.role}
@@ -504,7 +504,7 @@ export default function ProjectDetailPage({ params }: Props) {
           {overview.strategy && overview.strategy.length > 0 && (
             <section className="rounded-2xl bg-white dark:bg-[#212428] border border-gray-100 dark:border-gray-800 p-8 shadow-inbio space-y-4">
               <h2 className="text-xl font-bold font-heading text-gray-900 dark:text-white">
-                How We Planned It
+                Strategic Contribution
               </h2>
               <ul className="space-y-3">
                 {overview.strategy.map((item: string, idx: number) => (
@@ -521,7 +521,7 @@ export default function ProjectDetailPage({ params }: Props) {
           {overview.execution && overview.execution.length > 0 && (
             <section className="rounded-2xl bg-white dark:bg-[#212428] border border-gray-100 dark:border-gray-800 p-8 shadow-inbio space-y-4">
               <h2 className="text-xl font-bold font-heading text-gray-900 dark:text-white">
-                How It Was Executed On The Ground
+                Execution &amp; Evidence
               </h2>
               <ul className="space-y-3">
                 {overview.execution.map((item: string, idx: number) => (
@@ -542,7 +542,7 @@ export default function ProjectDetailPage({ params }: Props) {
               {overview.results && (
                 <div className="rounded-2xl bg-primary-50/60 dark:bg-primary-950/30 border border-primary-200 dark:border-primary-900/60 p-6 space-y-3">
                   <h3 className="text-base font-bold font-heading text-primary-800 dark:text-primary-300">
-                    What Worked &amp; Measurable Impact
+                    Observed Results &amp; Scope
                   </h3>
                   <ul className="space-y-2 text-xs sm:text-sm text-gray-700 dark:text-gray-300">
                     {overview.results.map((r: string, i: number) => (
