@@ -37,11 +37,27 @@ export default function ResumePage() {
     ],
   };
 
+  const profilePageSchema = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    url: "https://deepanshu.kainthola.com/resume",
+    mainEntity: {
+      "@type": "Person",
+      "@id": "https://deepanshu.kainthola.com/#person",
+      name: profileData.name,
+      jobTitle: profileData.roleH1,
+      description: profileData.bio,
+      url: "https://deepanshu.kainthola.com",
+      sameAs: [profileData.linkedin],
+    },
+  };
+
   const workExperience = timelineData.filter((item) => !item.isFuture && !item.isPlaceholder && item.id !== "mba");
 
   return (
     <div className="py-12 lg:py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
       <JsonLd data={breadcrumbSchema} />
+      <JsonLd data={profilePageSchema} />
 
       {/* Header and Download CTA */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 pb-8 border-b border-gray-200 dark:border-gray-800">

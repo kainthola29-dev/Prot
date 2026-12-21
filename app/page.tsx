@@ -4,6 +4,7 @@ import Link from "next/link";
 import { getContent } from "@/lib/content";
 import { HeroTyped } from "@/components/HeroTyped";
 import { SocialLinks } from "@/components/SocialIcons";
+import { TrackedAnchor } from "@/components/TrackedAnchor";
 import { IconRenderer } from "@/components/IconRenderer";
 import { JsonLd } from "@/components/JsonLd";
 import { 
@@ -580,7 +581,7 @@ export default function HomePage() {
         <div className="rounded-3xl bg-gradient-to-r from-gray-900 via-[#1E242C] to-slate-900 text-white p-10 sm:p-16 text-center space-y-6 shadow-2xl relative overflow-hidden border border-gray-800">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-emerald-950/80 text-emerald-400 border border-emerald-800/80">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-            <span>Target Roles: ₹18–25 LPA</span>
+            <span>Open to Senior Marketing Leadership Roles</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading tracking-tight max-w-2xl mx-auto text-white">
@@ -595,13 +596,15 @@ export default function HomePage() {
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
-            <a
+            <TrackedAnchor
               href="mailto:kainthola29@gmail.com?subject=Senior%20Marketing%20Opportunity%20%E2%80%94%20Deepanshu%20Kainthola"
+              eventName="email_click"
+              eventParams={{ content_name: "homepage_final_cta_email" }}
               className="px-8 py-3.5 rounded-xl bg-primary-600 hover:bg-primary-700 text-white font-semibold text-sm transition-all duration-300 shadow-lg hover:shadow-primary-600/40 hover:-translate-y-0.5 inline-flex items-center gap-2"
             >
               <span>Email: kainthola29@gmail.com</span>
               <ArrowRight className="w-4 h-4" />
-            </a>
+            </TrackedAnchor>
 
             <Link
               href="/resume"

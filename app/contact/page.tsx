@@ -1,6 +1,7 @@
 import React from "react";
 import { profileData } from "@/data/portfolioData";
 import { SocialLinks } from "@/components/SocialIcons";
+import { TrackedAnchor } from "@/components/TrackedAnchor";
 import { JsonLd } from "@/components/JsonLd";
 import { 
   Mail, 
@@ -73,14 +74,16 @@ export default function ContactPage() {
           </div>
 
           <div className="space-y-3 pt-2">
-            <a
+            <TrackedAnchor
               href="mailto:kainthola29@gmail.com?subject=Strategic%20Marketing%20Opportunity%20%E2%80%94%20Deepanshu%20Kainthola"
+              eventName="email_click"
+              eventParams={{ content_name: "contact_page_email" }}
               className="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-primary-600 hover:bg-primary-700 text-white font-semibold text-sm transition-all duration-300 shadow-md hover:shadow-primary-600/30 hover:-translate-y-0.5"
             >
               <Mail className="w-4 h-4" />
               <span>kainthola29@gmail.com</span>
               <ArrowRight className="w-4 h-4 ml-1" />
-            </a>
+            </TrackedAnchor>
 
             <div className="flex items-center justify-center gap-2 text-xs text-gray-500 pt-1">
               <Clock className="w-3.5 h-3.5 text-emerald-500" />
@@ -113,15 +116,17 @@ export default function ContactPage() {
 
           <div className="space-y-3 pt-2">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <a
+              <TrackedAnchor
                 href="https://wa.me/919599396969?text=Hi%20Deepanshu,%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect."
                 target="_blank"
                 rel="noopener noreferrer"
+                eventName="whatsapp_click"
+                eventParams={{ content_name: "contact_page_whatsapp" }}
                 className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white font-semibold text-xs uppercase tracking-wider transition-all duration-300 shadow-md hover:-translate-y-0.5"
               >
                 <MessageCircle className="w-4 h-4" />
                 <span>Chat on WhatsApp</span>
-              </a>
+              </TrackedAnchor>
 
               <a
                 href="tel:+919599396969"

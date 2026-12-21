@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { trackEvent } from "@/lib/gtag";
 
 export function WhatsAppButton() {
   const [isHovered, setIsHovered] = useState(false);
@@ -30,6 +31,7 @@ export function WhatsAppButton() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with Deepanshu on WhatsApp"
+        onClick={() => trackEvent("whatsapp_click", { link_url: whatsappUrl, content_name: "floating_whatsapp_button" })}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         className="relative flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-white shadow-xl hover:shadow-emerald-500/50 hover:scale-110 active:scale-95 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-emerald-400/40"

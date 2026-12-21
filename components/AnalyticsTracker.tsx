@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
+import { trackEvent } from "@/lib/gtag";
 
 export function AnalyticsTracker() {
   const pathname = usePathname();
@@ -14,6 +15,18 @@ export function AnalyticsTracker() {
 
     // Skip admin panel visits from distorting public visitor analytics
     if (pathname.startsWith("/admin")) return;
+
+    // Emit GA4 content view events for detail routes
+    if (pathname.startsWith("/case-studies/")) {
+      const slug = pathname.replace("/case-studies/", "");
+      if (slug) trackEvent("case_study_view", { content_type: "case_study", content_name: slug });
+    } else if (pathname.startsWith("/portfolio/")) {
+      const slug = pathname.replace("/portfolio/", "");
+      if (slug) trackEvent("portfolio_project_view", { content_type: "portfolio_project", project_name: slug });
+    } else if (pathname.startsWith("/insights/")) {
+      const slug = pathname.replace("/insights/", "");
+      if (slug) trackEvent("insight_article_view", { content_type: "insight_article", content_name: slug });
+    }
 
     try {
       const visitorKey = "dk_portfolio_visitor";

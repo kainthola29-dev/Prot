@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { profileData, navItems } from "@/data/portfolioData";
 import { SocialLinks } from "./SocialIcons";
+import { TrackedAnchor } from "./TrackedAnchor";
 
 export function Footer() {
   return (
@@ -58,9 +59,14 @@ export function Footer() {
               Open to leadership discussions, strategic consulting, and high-impact marketing roles.
             </p>
             <div className="space-y-1 text-xs">
-              <a href="mailto:kainthola29@gmail.com" className="text-primary-400 hover:underline block font-medium">
+              <TrackedAnchor
+                href="mailto:kainthola29@gmail.com"
+                eventName="email_click"
+                eventParams={{ content_name: "footer_email" }}
+                className="text-primary-400 hover:underline block font-medium"
+              >
                 kainthola29@gmail.com
-              </a>
+              </TrackedAnchor>
               <a href="tel:+919599396969" className="text-gray-300 hover:text-white block">
                 +91-9599396969
               </a>

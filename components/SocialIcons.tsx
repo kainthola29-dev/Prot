@@ -1,4 +1,7 @@
+"use client";
+
 import React from "react";
+import { trackEvent } from "@/lib/gtag";
 
 interface SocialLinksProps {
   className?: string;
@@ -17,6 +20,7 @@ export function SocialLinks({
         target="_blank" 
         rel="noopener noreferrer" 
         aria-label="LinkedIn"
+        onClick={() => trackEvent("linkedin_click", { link_url: "https://www.linkedin.com/in/deepanshu-kainthola/" })}
         className={itemClassName}
       >
         <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">

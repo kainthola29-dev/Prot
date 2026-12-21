@@ -13,8 +13,9 @@ interface PortfolioFilterProps {
 export function PortfolioFilter({ projects }: PortfolioFilterProps) {
   const [activeCategory, setActiveCategory] = useState("All");
 
-  const categories = [
+  const baseCategories = [
     "All",
+    "Retail Marketing & Production",
     "Video Production",
     "Digital Marketing",
     "Content Strategy",
@@ -22,6 +23,15 @@ export function PortfolioFilter({ projects }: PortfolioFilterProps) {
     "Social Impact & CSR",
     "Web & Platforms",
   ];
+
+  const categories = baseCategories.filter(
+    (cat) => cat === "All" || projects.some((p) => p.category.toLowerCase() === cat.toLowerCase())
+  );
+  projects.forEach((p) => {
+    if (p.category && !categories.some((c) => c.toLowerCase() === p.category.toLowerCase())) {
+      categories.push(p.category);
+    }
+  });
 
   const filteredProjects = activeCategory === "All"
     ? projects

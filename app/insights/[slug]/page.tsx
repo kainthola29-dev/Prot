@@ -131,7 +131,23 @@ export default function ArticleDetailPage({ params }: Props) {
     : `https://deepanshu.kainthola.com${rawImage.startsWith("/") ? "" : "/"}${rawImage}`;
   const imageAlt = art.imageAlt || art.title;
 
-  const publishedIso = /^\d{4}-\d{2}-\d{2}$/.test(art.date || "") ? art.date : "2026-10-01";
+  const parsePublishedIso = (dateStr?: string): string => {
+    if (!dateStr) return "2026-10-01";
+    const trimmed = dateStr.trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(trimmed)) return trimmed;
+    const monthMap: Record<string, string> = {
+      jan: "01", feb: "02", mar: "03", apr: "04", may: "05", jun: "06",
+      jul: "07", aug: "08", sep: "09", oct: "10", nov: "11", dec: "12",
+    };
+    const parts = trimmed.split(/\s+/);
+    if (parts.length === 2 && /^\d{4}$/.test(parts[1])) {
+      const m = monthMap[parts[0].toLowerCase().slice(0, 3)] || "01";
+      return `${parts[1]}-${m}-01`;
+    }
+    return "2026-10-01";
+  };
+
+  const publishedIso = parsePublishedIso(art.date);
 
   const articleSchema = {
     "@context": "https://schema.org",

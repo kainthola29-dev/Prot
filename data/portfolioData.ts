@@ -40,7 +40,7 @@ export const profileData = {
   twitter: "https://x.com/kainthola_DK",
   facebook: "https://www.facebook.com/deepanshu.kainthola.79",
   instagram: "https://www.instagram.com/deepanshukainthola/",
-  statusBadge: "Available for Senior Marketing Roles (₹18–25 LPA)",
+  statusBadge: "Open to Senior Marketing Leadership Roles",
   primaryCompany: "Vision India Services Pvt. Ltd.",
   companyUrl: "https://vispl.co.in",
   profilePhoto: "/images/deepanshu.webp",

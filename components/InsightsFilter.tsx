@@ -20,11 +20,24 @@ const MONTH_MAP: Record<string, number> = {
 
 function parseDateScore(dateStr?: string): number {
   if (!dateStr) return 0;
-  const parts = dateStr.trim().split(/\s+/);
+  const trimmed = dateStr.trim();
+
+  // Support ISO dates like "2026-12-19"
+  const isoMatch = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (isoMatch) {
+    const year = parseInt(isoMatch[1], 10);
+    const month = parseInt(isoMatch[2], 10);
+    const day = parseInt(isoMatch[3], 10);
+    return year * 10000 + month * 100 + day;
+  }
+
+  // Support month-year formats like "Sep 2026"
+  const parts = trimmed.split(/\s+/);
   if (parts.length === 2) {
-    const month = MONTH_MAP[parts[0].toLowerCase().slice(0, 3)] ?? 0;
+    const monthIdx = MONTH_MAP[parts[0].toLowerCase().slice(0, 3)];
+    const month = monthIdx !== undefined ? monthIdx + 1 : 1;
     const year = parseInt(parts[1], 10) || 2024;
-    return year * 100 + month;
+    return year * 10000 + month * 100 + 1;
   }
   return 0;
 }
@@ -34,13 +47,22 @@ export function InsightsFilter({ articles }: InsightsFilterProps) {
   const [currentPage, setCurrentPage] = useState(1);
   const containerRef = useRef<HTMLDivElement>(null);
 
-  const categories = [
+  const baseCategories = [
     "All",
+    "Marketing Strategy",
+    "Social Media Strategy",
     "Production Gear & Studio Lab",
     "Creative Direction",
-    "Marketing Strategy",
-    "AI & Leadership"
+    "AI & Leadership",
   ];
+
+  // Include any additional categories from articles without duplicating case-insensitively
+  const categories = [...baseCategories];
+  articles.forEach((a) => {
+    if (a.category && !categories.some((c) => c.toLowerCase() === a.category.toLowerCase())) {
+      categories.push(a.category);
+    }
+  });
 
   // Sort articles newest first
   const sortedArticles = [...articles].sort(

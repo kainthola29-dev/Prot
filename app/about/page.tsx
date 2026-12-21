@@ -67,6 +67,21 @@ export default function AboutPage() {
     ],
   };
 
+  const profilePageSchema = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    url: "https://deepanshu.kainthola.com/about",
+    mainEntity: {
+      "@type": "Person",
+      "@id": "https://deepanshu.kainthola.com/#person",
+      name: profileData.name,
+      jobTitle: profileData.roleH1,
+      description: profileData.bio,
+      url: "https://deepanshu.kainthola.com",
+      sameAs: [profileData.linkedin, profileData.twitter, profileData.facebook, profileData.instagram],
+    },
+  };
+
   // Filter historical roles from future vision for clean presentation
   const workHistory = timelineData.filter((item) => !item.isFuture && item.id !== "mba");
   const futureVision = timelineData.find((item) => item.isFuture);
@@ -139,6 +154,7 @@ export default function AboutPage() {
   return (
     <div className="pt-2 sm:pt-4 pb-16 lg:pb-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 lg:space-y-24">
       <JsonLd data={breadcrumbSchema} />
+      <JsonLd data={profilePageSchema} />
 
       {/* 1. HERO SECTION WITH STICKY PHOTO & EMBEDDED OPERATING PHILOSOPHY */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
