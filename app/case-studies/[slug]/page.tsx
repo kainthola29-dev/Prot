@@ -175,6 +175,21 @@ export default function CaseStudyDetailPage({ params }: Props) {
             <p className="text-sm sm:text-base text-gray-600 dark:text-gray-400 leading-relaxed">
               {cs.sections.context}
             </p>
+            {cs.sections.researchInsights && cs.sections.researchInsights.length > 0 && (
+              <div className="pt-3 border-t border-gray-100 dark:border-gray-800 space-y-2">
+                <h3 className="text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                  Key Research &amp; Audience Insights
+                </h3>
+                <ul className="space-y-2">
+                  {cs.sections.researchInsights.map((insight, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5 text-sm text-gray-600 dark:text-gray-400">
+                      <span className="text-primary-600 font-bold">•</span>
+                      <span>{insight}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
 
           {/* 3. Strategy */}
@@ -195,6 +210,53 @@ export default function CaseStudyDetailPage({ params }: Props) {
               ))}
             </ul>
           </div>
+
+          {/* My Role & Scope Ownership */}
+          {(cs.sections.myRole || cs.sections.scopeBreakdown) && (
+            <div className="rounded-2xl bg-white dark:bg-[#212428] border border-gray-100 dark:border-gray-800 p-8 shadow-inbio space-y-4">
+              <div className="text-xs font-bold uppercase tracking-wider text-primary-600 dark:text-primary-400">
+                Ownership &amp; Collaboration Scope
+              </div>
+              <h2 className="text-xl font-bold font-heading text-gray-900 dark:text-white">
+                My Role vs. Team &amp; Organisational Scope
+              </h2>
+              {cs.sections.myRole && (
+                <p className="text-sm sm:text-base text-gray-600 dark:text-gray-400 leading-relaxed">
+                  {cs.sections.myRole}
+                </p>
+              )}
+              {cs.sections.scopeBreakdown && (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                  <div className="p-4 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/80 dark:border-emerald-900/50 space-y-2">
+                    <h3 className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
+                      My Direct Contribution
+                    </h3>
+                    <ul className="space-y-1.5 text-xs sm:text-sm text-gray-700 dark:text-gray-300">
+                      {cs.sections.scopeBreakdown.personal.map((item, i) => (
+                        <li key={i} className="flex items-start gap-2">
+                          <span className="text-emerald-600 font-bold">•</span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="p-4 rounded-xl bg-gray-50 dark:bg-[#1A1D21] border border-gray-200/80 dark:border-gray-800 space-y-2">
+                    <h3 className="text-xs font-bold uppercase tracking-wider text-gray-600 dark:text-gray-400">
+                      Cross-Functional Team Scope
+                    </h3>
+                    <ul className="space-y-1.5 text-xs sm:text-sm text-gray-600 dark:text-gray-400">
+                      {cs.sections.scopeBreakdown.team.map((item, i) => (
+                        <li key={i} className="flex items-start gap-2">
+                          <span className="text-gray-400 font-bold">•</span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
 
           {/* 4. Execution */}
           <div className="rounded-2xl bg-white dark:bg-[#212428] border border-gray-100 dark:border-gray-800 p-8 shadow-inbio space-y-4">

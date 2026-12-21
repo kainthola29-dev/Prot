@@ -161,7 +161,14 @@ export interface CaseStudyItem {
   sections: {
     challenge: string;
     context: string;
+    researchInsights?: string[];
     strategy: string[];
+    myRole?: string;
+    scopeBreakdown?: {
+      personal: string[];
+      team: string[];
+      organizational: string;
+    };
     execution: string[];
     results: string[];
     lessons: string[];

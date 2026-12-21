@@ -41,16 +41,20 @@ export default function HomePage() {
         url: "https://deepanshu.kainthola.com",
         sameAs: [profileData.linkedin],
         knowsAbout: [
-          "Digital Marketing",
-          "Content Strategy",
-          "SEO Architecture",
-          "Brand Marketing",
-          "Employer Branding",
-          "Social Media Marketing",
-          "Campaign Management",
           "Marketing Strategy",
+          "Brand Strategy",
+          "Digital Marketing",
+          "Social Media Marketing",
+          "Content Strategy",
+          "SEO",
+          "Website Management",
+          "Employer Branding",
+          "Corporate Communications",
           "Video Production",
-          "AI for Marketing"
+          "Creative Direction",
+          "Integrated Campaigns",
+          "AI and Digital Innovation",
+          "Business Strategy"
         ],
         worksFor: {
           "@type": "Organization",
@@ -152,7 +156,7 @@ export default function HomePage() {
                   <div className="relative w-full h-[430px] sm:h-[480px] rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800">
                     <Image
                       src="/images/deepanshu.webp"
-                      alt="Deepanshu Kainthola — Marketing Specialist"
+                      alt="Deepanshu Kainthola — Integrated Marketing & Brand Growth Manager"
                       fill
                       priority
                       className="object-cover object-top hover:scale-105 transition-transform duration-500"

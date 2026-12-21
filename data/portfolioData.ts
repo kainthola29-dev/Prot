@@ -21,30 +21,30 @@ export const navItems: NavItem[] = [
 ];
 
 export const profileData = {
-  name: "Deepanshu Kainthola",
-  shortName: "D. Kainthola",
-  monogram: "DK",
-  tagline: "WELCOME TO MY WORLD",
-  roleH1: "Marketing Specialist",
-  typedRoles: [
-    "& GTM Strategist.",
-    "& Campaign Architect.",
-    "& Brand Growth Manager.",
-    "& Video & Media Director."
+  "name": "Deepanshu Kainthola",
+  "shortName": "D. Kainthola",
+  "monogram": "DK",
+  "tagline": "WELCOME TO MY WORLD",
+  "roleH1": "Integrated Marketing & Brand Growth Manager",
+  "typedRoles": [
+    "& Marketing Strategist.",
+    "& Brand Growth Lead.",
+    "& Content & SEO Architect.",
+    "& Creative & Video Director."
   ],
-  bio: "Marketing Specialist combining 7.7 Years Exp. across retail store openings, on-ground GTM rollouts, multi-city activations, video production, and integrated marketing campaigns across 12+ corporate brands.",
-  location: "Delhi NCR, India",
-  email: "kainthola29@gmail.com",
-  phone: "+91-9599396969",
-  linkedin: "https://www.linkedin.com/in/deepanshu-kainthola/",
-  twitter: "https://x.com/kainthola_DK",
-  facebook: "https://www.facebook.com/deepanshu.kainthola.79",
-  instagram: "https://www.instagram.com/deepanshukainthola/",
-  statusBadge: "Open to Senior Marketing Leadership Roles",
-  primaryCompany: "Vision India Services Pvt. Ltd.",
-  companyUrl: "https://vispl.co.in",
-  profilePhoto: "/images/deepanshu.webp",
-  experienceYears: "7.7 Years Exp.",
+  "bio": "Integrated marketing and brand growth professional combining 7.7 Years Exp. across marketing strategy, brand building, SEO, content architecture, employer branding, retail launches, and video production across 12+ enterprise brands.",
+  "location": "Delhi NCR, India",
+  "email": "kainthola29@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/deepanshu-kainthola/",
+  "twitter": "https://x.com/kainthola_DK",
+  "facebook": "https://www.facebook.com/deepanshu.kainthola.79",
+  "instagram": "https://www.instagram.com/deepanshukainthola/",
+  "statusBadge": "Open to Senior Marketing Leadership Roles",
+  "primaryCompany": "Vision India Services Pvt. Ltd.",
+  "companyUrl": "https://vispl.co.in",
+  "profilePhoto": "/images/deepanshu.webp",
+  "phone": "+91-9599396969",
+  "experienceYears": "7.7 Years Exp."
 };
 
 export const statsData: StatItem[] = [
@@ -56,120 +56,262 @@ export const statsData: StatItem[] = [
 
 export const servicesData: ServiceItem[] = [
   {
-    id: "gtm-launch-marketing",
-    slug: "gtm-launch-marketing",
-    title: "GTM & Centre Launch Strategy",
-    category: "LAUNCH & EXPANSION",
-    description: "Date-locked launch execution, multi-state centre rollouts, site readiness, and high-footfall community mobilization.",
-    iconName: "TrendingUp",
-    fullDescription: "Structuring repeatable GTM launch playbooks that eliminate opening delays and drive maximum Day-1 momentum. From site-readiness alignment to state-level opening ceremonies across multi-state footprints (Bihar, Rajasthan's Ulehri, and Ranchi), I orchestrate cross-functional operations, local outreach, and field execution to deliver date-locked launches with zero slippage.",
-    deliverables: [
-      "New Centre Opening (NCO) Sprint Playbooks (D-12 to D+12 Calendars)",
-      "Site-Readiness Alignment across Operations, Branding & Local Teams",
-      "Multi-State Rollout Management (Bihar, Rajasthan's Ulehri, Ranchi)",
-      "Inauguration Ceremonies, VIP & Government Stakeholder Coordination",
-      "Post-Launch Performance Scorecards & Footfall Tracking"
+    "id": "gtm-launch-marketing",
+    "slug": "gtm-launch-marketing",
+    "title": "Integrated Marketing & GTM Strategy",
+    "category": "MARKETING & GROWTH STRATEGY",
+    "description": "Full-funnel marketing strategy, GTM rollouts, multi-channel acquisition, CRO, and measurable business growth across 12+ brands.",
+    "iconName": "BarChart3",
+    "fullDescription": "Aligning brand positioning, audience acquisition, and business objectives into one measurable growth system. From go-to-market launch calendars and multi-state centre rollouts (Bihar, Rajasthan's Ulehri, Ranchi) to digital lead funnels and conversion optimisation, I connect marketing execution directly to organisational outcomes.",
+    "deliverables": [
+      "Integrated Marketing Roadmaps & Full-Funnel Growth Architecture",
+      "Go-To-Market (GTM) Launch Playbooks for Brands, Centres & Products",
+      "Multi-Brand Portfolio Governance across 12+ Enterprise Entities",
+      "Conversion Rate Optimisation (CRO), Analytics & Attribution Reporting",
+      "Campaign Budgeting, Vendor Negotiation & P&L Discipline"
     ],
-    methodology: [
-      { step: "01", title: "Site Readiness & Audit", desc: "Auditing physical infrastructure readiness, local regulatory clearances, and operational opening timelines." },
-      { step: "02", title: "NCO Playbook Execution", desc: "Deploying the date-locked D-12 to D+12 launch calendar covering on-ground branding, teaser buzz, and stakeholder mobilization." },
-      { step: "03", title: "Inauguration & Mobilization", desc: "Executing high-profile launch day ceremonies, VIP protocol, on-site logistics, and local media coverage." },
-      { step: "04", title: "Post-Launch Handover", desc: "Synthesizing launch metrics, vendor scorecards, and local operational handover to ensure sustained footfall." }
+    "methodology": [
+      {
+        "step": "01",
+        "title": "Business & Audience Audit",
+        "desc": "Mapping commercial objectives, customer intent, competitive whitespace, and funnel drop-offs."
+      },
+      {
+        "step": "02",
+        "title": "Integrated Strategy & GTM Design",
+        "desc": "Connecting brand narrative, paid/organic acquisition, and on-ground touchpoints into one execution calendar."
+      },
+      {
+        "step": "03",
+        "title": "Cross-Functional Execution",
+        "desc": "Coordinating creative, content, ops, and external vendors under date-locked milestones."
+      },
+      {
+        "step": "04",
+        "title": "Measurement & Iteration",
+        "desc": "Tracking conversion behaviour in GA4 and Search Console to refine ROI and eliminate wasted spend."
+      }
     ],
-    metrics: [
-      { label: "Rollout Footprint", value: "Multi-State" },
-      { label: "Launch Discipline", value: "Zero Slippage" },
-      { label: "Scale Handled", value: "40+ Centres" }
+    "metrics": [
+      {
+        "label": "Audience Reach",
+        "value": "10M+"
+      },
+      {
+        "label": "Brands Managed",
+        "value": "12+ Brands"
+      },
+      {
+        "label": "Campaigns Delivered",
+        "value": "100+"
+      }
     ],
-    tools: ["Launch Gantt Charts", "NCO Playbooks", "Google Analytics 4", "Meta Business Suite", "Microsoft Excel", "Vendor Portals"],
-    featuredProjects: ["seci-ranchi-women-skilling", "vispl", "employ-india-connect-webinar"]
+    "tools": [
+      "Google Analytics 4",
+      "Google Search Console",
+      "Meta Business Suite",
+      "Microsoft Excel",
+      "WordPress",
+      "AI Workflows"
+    ],
+    "featuredProjects": [
+      "employ-india",
+      "just-job",
+      "seci-ranchi-women-skilling"
+    ]
   },
   {
-    id: "retail-marketing-in-store",
-    slug: "retail-marketing-in-store",
-    title: "Retail Marketing & Store Openings",
-    category: "RETAIL & BRAND EXPERIENCE",
-    description: "New store opening marketing strategies, post-launch video walkthroughs, in-store visual merchandising, and footfall acceleration.",
-    iconName: "Layers",
-    fullDescription: "Driving footfall from the high street into the store. At Meena Bazaar, I planned comprehensive marketing launch strategies for new store openings and personally directed and shot dynamic post-launch store walkthroughs. I bridge offline retail visual merchandising with high-converting digital storytelling to turn opening buzz into recurring commercial visits.",
-    deliverables: [
-      "New Store Opening Marketing Strategy & Countdown Campaigns",
-      "Post-Launch 4K Store Walkthrough Direction & Cinematography",
-      "In-Store Visual Branding, Facade Standards & Customer Touchpoints",
-      "Regional Creator & Influencer Store Activation Invites",
-      "Festive Launch Calendars & Seasonal Collection Rollouts"
+    "id": "retail-marketing-in-store",
+    "slug": "retail-marketing-in-store",
+    "title": "Brand Strategy, Retail & Campaigns",
+    "category": "BRAND & CAMPAIGN LEADERSHIP",
+    "description": "Brand positioning, new store opening marketing strategies, retail visual storytelling, creator partnerships, and omnichannel launches.",
+    "iconName": "Layers",
+    "fullDescription": "Building distinctive brand equity that translates into real customer action—both online and in physical retail spaces. At Meena Bazaar, I planned marketing strategies for new store openings, directed post-launch 4K store walkthroughs, and led 35+ creator collaborations across Instagram, YouTube, and Facebook.",
+    "deliverables": [
+      "Brand Positioning, Visual Identity & Campaign Direction",
+      "New Store Opening Marketing Strategy & Launch Countdown Plans",
+      "Post-Launch 4K Store Walkthroughs & Retail Merchandising Visuals",
+      "Creator & Influencer Campaign Strategy (35+ Collaborations)",
+      "Seasonal & Festive Omnichannel Launch Calendars"
     ],
-    methodology: [
-      { step: "01", title: "Catchment & Competitor Scan", desc: "Analyzing high-street footfall patterns, demographic density, and regional shopper preferences." },
-      { step: "02", title: "Launch Marketing Strategy", desc: "Developing teaser countdowns, regional influencer seeding, and launch-day promotional footfall drivers." },
-      { step: "03", title: "Post-Launch Walkthroughs", desc: "Directing and shooting cinematic 4K store tours immediately after launch to showcase visual merchandising and bridal collections." },
-      { step: "04", title: "Sustained Footfall Funnels", desc: "Connecting in-store shopper experience with ongoing festive campaigns, social reels, and seasonal promotions." }
+    "methodology": [
+      {
+        "step": "01",
+        "title": "Brand & Catchment Discovery",
+        "desc": "Understanding heritage positioning, younger demographic shifts, and local store catchment dynamics."
+      },
+      {
+        "step": "02",
+        "title": "Launch & Campaign Blueprint",
+        "desc": "Planning pre-launch teasers, creator seeding, and launch-day footfall drivers."
+      },
+      {
+        "step": "03",
+        "title": "Authentic Visual Capture",
+        "desc": "Directing studio shoots and post-launch store tours to showcase real craft and in-store experience."
+      },
+      {
+        "step": "04",
+        "title": "Omnichannel Amplification",
+        "desc": "Distributing platform-native formats across Instagram, YouTube, and Facebook to sustain momentum."
+      }
     ],
-    metrics: [
-      { label: "Retail Brand", value: "Meena Bazaar" },
-      { label: "Influencer Collabs", value: "35+ Creators" },
-      { label: "Store Assets Produced", value: "120+ Shoots" }
+    "metrics": [
+      {
+        "label": "Influencer Collabs",
+        "value": "35+ Creators"
+      },
+      {
+        "label": "Festive Impressions",
+        "value": "3.2M+ Organic"
+      },
+      {
+        "label": "Production Output",
+        "value": "120+ Shoots"
+      }
     ],
-    tools: ["Sony Alpha Cameras", "DJI Gimbals", "Adobe Premiere Pro", "Meta Business Suite", "Canva", "CapCut Pro"],
-    featuredProjects: ["meena-bazaar-fashion-films", "denvax", "vispl-branding"]
+    "tools": [
+      "Meta Business Suite",
+      "Sony Alpha Systems",
+      "DJI Gimbals",
+      "Adobe Premiere Pro",
+      "Canva"
+    ],
+    "featuredProjects": [
+      "meena-bazaar-fashion-films",
+      "denvax-healthcare-storytelling",
+      "vispl-employer-branding"
+    ]
   },
   {
-    id: "btl-activations-vendor-ops",
-    slug: "btl-activations-vendor-ops",
-    title: "BTL Activations & Vendor Operations",
-    category: "FIELD & VENDOR OPERATIONS",
-    description: "Vendor sourcing, rate negotiation, signage fabrication, OOH media deployment, and on-ground community event execution.",
-    iconName: "Users",
-    fullDescription: "Operational rigor where the rubber meets the road. I build vetted vendor panels—signage fabricators, OOH media owners, commercial printers, and event production partners—negotiating competitive commercial rates, issuing POs, and managing launch P&L budgets. On the ground, I lead high-footfall community activations, awareness camps, and field events with meticulous logistics control.",
-    deliverables: [
-      "Vetted Vendor Panel Sourcing & SLA Rate Negotiation",
-      "Signage, Facade & In-Centre Branding Fabrication Oversight",
-      "OOH Media Planning, Go-Live Verification & Proof of Execution",
-      "Launch P&L Ownership, Purchase Orders (POs) & Cost Efficiency",
-      "On-Ground Community Activations, Registration Camps & Field Events"
+    "id": "btl-activations-vendor-ops",
+    "slug": "btl-activations-vendor-ops",
+    "title": "Employer Branding, Comms & Activations",
+    "category": "REPUTATION & STAKEHOLDER COMMS",
+    "description": "Corporate communications, employer branding, CSR storytelling, stakeholder alignment, and on-ground activation management.",
+    "iconName": "Users",
+    "fullDescription": "Shaping how employees, enterprise clients, and institutional partners perceive an organisation. From building #BharatAtWork employer narratives and executive communications at Vision India Services to documenting SECI CSR skilling centres across Jharkhand, Bihar, and Rajasthan, I turn real operational work into lasting corporate trust.",
+    "deliverables": [
+      "Employer Value Proposition (EVP) & Corporate Reputation Strategy",
+      "Executive Communications, LinkedIn Authority & Leadership Messaging",
+      "CSR & Social Impact Documentation (SECI Ranchi, Niyukti Shakti)",
+      "On-Ground Activations, Signage Fabrication & Vendor Coordination",
+      "Community Mobilisation & Multi-State Launch Readiness"
     ],
-    methodology: [
-      { step: "01", title: "Vendor Vetting & RFP", desc: "Sourcing regional fabrication, printing, and event agencies with strict SLA and quality benchmarks." },
-      { step: "02", title: "Commercial Rate Negotiation", desc: "Negotiating volume-discounted rate cards, structuring clear milestone POs, and protecting launch P&L margins." },
-      { step: "03", title: "On-Ground Execution & Oversight", desc: "Supervising physical signage installation, stage setups, sound/lighting checks, and local permit clearances." },
-      { step: "04", title: "SLA Audit & Cost Reconciliation", desc: "Conducting post-launch audit of delivered assets against PO terms before final invoice settlement." }
+    "methodology": [
+      {
+        "step": "01",
+        "title": "Culture & Stakeholder Audit",
+        "desc": "Interviewing frontline teams, leadership, and partners to surface credible proof points."
+      },
+      {
+        "step": "02",
+        "title": "Narrative & EVP Framing",
+        "desc": "Structuring corporate messaging for talent attraction, B2B buyers, and institutional auditors."
+      },
+      {
+        "step": "03",
+        "title": "Field & Event Execution",
+        "desc": "Coordinating vendors, site readiness, and community mobilisation on date-locked schedules."
+      },
+      {
+        "step": "04",
+        "title": "Transparent Impact Reporting",
+        "desc": "Publishing verified outcomes and visual proof that strengthen renewal and brand trust."
+      }
     ],
-    metrics: [
-      { label: "Community Mobilized", value: "1,200+ Mobilized" },
-      { label: "Vendor Panel", value: "Multi-Agency" },
-      { label: "Budget Governance", value: "100% P&L Tracked" }
+    "metrics": [
+      {
+        "label": "Women Skilled",
+        "value": "121 Candidates"
+      },
+      {
+        "label": "Live Webinar",
+        "value": "850+ Attendees"
+      },
+      {
+        "label": "Scale Supported",
+        "value": "32K+ Associates"
+      }
     ],
-    tools: ["Vendor Management Portals", "Purchase Order (PO) Workflows", "OOH Verification Checklists", "Google Sheets", "Canva"],
-    featuredProjects: ["seci-ranchi-women-skilling", "vispl", "employ-india-connect-webinar"]
+    "tools": [
+      "LinkedIn",
+      "Meta Business Suite",
+      "Vendor Workflows",
+      "Microsoft Excel",
+      "Canva"
+    ],
+    "featuredProjects": [
+      "vispl-employer-branding",
+      "seci-ranchi-women-skilling",
+      "niyukti-shakti"
+    ]
   },
   {
-    id: "video-media-production",
-    slug: "video-media-production",
-    title: "Video & Media Production",
-    category: "VISUAL STORYTELLING",
-    description: "Hands-on video production, retail store tours, impact documentaries, multi-camera shoots, and high-retention digital formats.",
-    iconName: "Video",
-    fullDescription: "From camera lens to final color grade, I direct, shoot, and supervise high-retention visual content. Whether retail store walkthroughs for Meena Bazaar, documentary-style CSR impact films across rural India, or snappy executive video carousels, I build visual stories that capture and hold human attention.",
-    deliverables: [
-      "End-to-End Video Production (Pre-production, Shooting, Post)",
-      "Retail Store Tours, Architectural Walkthroughs & Merchandising Shoots",
-      "High-Impact Docu-series & CSR Impact Films (SECI Ranchi, Tatsat)",
-      "Platform-Native Short-Form Content (Reels, Shorts, Video Ads)",
-      "Executive Interviews, Time-lapses & Event Coverage"
+    "id": "video-media-production",
+    "slug": "video-media-production",
+    "title": "Content, SEO & Video Direction",
+    "category": "CONTENT, SEO & MEDIA",
+    "description": "Editorial architecture, technical & AI-search SEO (GEO/AEO), high-converting copy, and hands-on 4K video direction.",
+    "iconName": "Video",
+    "fullDescription": "Combining strategic content architecture with hands-on media production. Whether engineering B2B organic search growth (+120% organic impressions at GreenCall HRMS), structuring GEO/AEO-ready essays, or directing 4K store walkthroughs, medical trust films, and CSR documentaries, I build content assets that earn attention and search visibility.",
+    "deliverables": [
+      "Content Architecture, Editorial Roadmaps & Executive Thought Leadership",
+      "Technical SEO, Schema Markup & AI Search (GEO/AEO) Strategy",
+      "End-to-End Video Production (Scripting, Lighting, Camera, Post)",
+      "B2B Product Landing Pages & Compliance Knowledge Hubs",
+      "AI-Assisted Research & Workflow Automation"
     ],
-    methodology: [
-      { step: "01", title: "Scripting & Shot Planning", desc: "Developing storyboard concepts, hook-driven scripts, location logistics, and talent shot lists." },
-      { step: "02", title: "Cinematic Production", desc: "Directing lighting, multi-camera cinematography, audio capture, and b-roll visual textures." },
-      { step: "03", title: "Post-Production Polish", desc: "Executing tight editorial cuts, dynamic pacing, sound design, color grading, and on-brand typography." },
-      { step: "04", title: "Multi-Format Optimization", desc: "Rendering aspect-ratio optimized assets (9:16, 16:9, 1:1) with burned-in subtitles for mobile feeds." }
+    "methodology": [
+      {
+        "step": "01",
+        "title": "Intent & Topic Architecture",
+        "desc": "Mapping buyer questions, search intent, and brand expertise into structured content clusters."
+      },
+      {
+        "step": "02",
+        "title": "Practitioner-Led Creation",
+        "desc": "Writing clear, experience-backed copy and directing multi-camera video shoots."
+      },
+      {
+        "step": "03",
+        "title": "Technical & Visual Polish",
+        "desc": "Applying structured JSON-LD schema, calibrated colour grading, and clean aspect-ratio formatting."
+      },
+      {
+        "step": "04",
+        "title": "Search & Audience Distribution",
+        "desc": "Tracking impressions, CTR, and engagement in Search Console and GA4 to compound results."
+      }
     ],
-    metrics: [
-      { label: "Video Projects", value: "120+ Shoots" },
-      { label: "Views Driven", value: "10M+ Organic" },
-      { label: "Turnaround Speed", value: "<48 Hours" }
+    "metrics": [
+      {
+        "label": "Organic Reach Lift",
+        "value": "+120%"
+      },
+      {
+        "label": "Video Productions",
+        "value": "120+ Shoots"
+      },
+      {
+        "label": "Print & Editorial",
+        "value": "45+ Bylines"
+      }
     ],
-    tools: ["Sony FX3 / A7 / A6300", "DJI Pocket 3", "DJI Mic 2", "Adobe Premiere Pro", "Blackmagic Camera App", "DaVinci Resolve"],
-    featuredProjects: ["meena-bazaar-fashion-films", "tatsat-impact-documentaries", "seci-ranchi-women-skilling"]
+    "tools": [
+      "Google Search Console",
+      "WordPress",
+      "Adobe Premiere Pro",
+      "Sony FX3 / A6300",
+      "DJI Pocket 3",
+      "DaVinci Resolve"
+    ],
+    "featuredProjects": [
+      "greencall-seo",
+      "meena-bazaar-fashion-films",
+      "tatsat-impact-documentaries"
+    ]
   }
 ];
 
@@ -1674,127 +1816,214 @@ export const projectsData: ProjectItem[] = [
 
 export const caseStudiesData: CaseStudyItem[] = [
   {
-    id: "seci-ranchi-women-skilling",
-    slug: "seci-ranchi-women-skilling",
-    title: "SECI Ranchi Women Skilling Impact Initiative",
-    subtitle: "Multi-State Centre Expansion, Site Readiness, and High-Footfall Community Mobilization",
-    category: "GTM Rollouts & Centre Launches",
-    organization: "Talent Foundation / SECI",
-    date: "2024",
-    heroGradient: "from-amber-700 via-orange-800 to-stone-900",
-    image: "/images/projects/niyukti-shakti.svg",
-    metrics: [
-      { label: "Women Trained", value: "121 Candidates" },
-      { label: "Placed in Jobs", value: "~85 Placed" },
-      { label: "Batches Completed", value: "4 Batches" },
-      { label: "Reporting Quality", value: "100% Verified" }
+    "id": "seci-ranchi-women-skilling",
+    "slug": "seci-ranchi-women-skilling",
+    "title": "SECI Ranchi Women Skilling Impact Initiative",
+    "subtitle": "Multi-State Centre Expansion, Site Readiness, and High-Footfall Community Mobilization",
+    "category": "GTM Rollouts & Centre Launches",
+    "organization": "Talent Foundation / SECI",
+    "date": "2024",
+    "heroGradient": "from-amber-700 via-orange-800 to-stone-900",
+    "image": "/images/projects/niyukti-shakti.svg",
+    "metrics": [
+      {
+        "label": "Women Trained",
+        "value": "121 Candidates"
+      },
+      {
+        "label": "Placed in Jobs",
+        "value": "~85 Placed"
+      },
+      {
+        "label": "Batches Completed",
+        "value": "4 Batches"
+      },
+      {
+        "label": "Reporting Quality",
+        "value": "100% Verified"
+      }
     ],
-    sections: {
-      challenge: "Establishing and inaugurating physical skill development centres across challenging multi-state geographies (including Bihar, Rajasthan's Ulehri, and Ranchi, Jharkhand) required seamless site-readiness alignment, local vendor coordination, and community mobilization under date-locked government and corporate timelines.",
-      context: "Rapid facility expansion demands rigorous operational coordination between central leadership, local site engineers, signage fabricators, and regional mobilization teams to guarantee Day-1 launch readiness.",
-      strategy: [
+    "sections": {
+      "challenge": "Establishing and inaugurating physical skill development centres across challenging multi-state geographies (including Bihar, Rajasthan's Ulehri, and Ranchi, Jharkhand) required seamless site-readiness alignment, local vendor coordination, and community mobilization under date-locked government and corporate timelines.",
+      "context": "Rapid facility expansion demands rigorous operational coordination between central leadership, local site engineers, signage fabricators, and regional mobilization teams to guarantee Day-1 launch readiness.",
+      "strategy": [
         "Standardized Centre Launch Readiness: Developed a repeatable opening checklist covering facade branding, internal facility signage, audio-visual readiness, and local protocol alignment.",
         "Multi-State Ground Coordination: Orchestrated launch preparations across centres in Bihar, Rajasthan's Ulehri, and Ranchi (Jharkhand).",
         "High-Footfall Mobilization: Partnered with local community leaders, district administration, and field mobilizers to drive opening day candidate turnout.",
         "Evidence-Backed Media Coverage: Documented verified training batches and high-impact placement milestones for corporate and CSR stakeholders."
       ],
-      execution: [
+      "execution": [
         "Traveled to the Ranchi skill center to coordinate video interviews and photojournalism.",
         "Designed comprehensive CSR progress reports and social media photo-stories.",
         "Produced a documentary recap film screened during project review meetings."
       ],
-      results: [
+      "results": [
         "Successfully documented 121 female candidates trained across 4 rigorous batches, with ~85 placed into formal employment.",
         "Earned praise from SECI project auditors for transparent, evidence-backed impact reporting.",
         "Served as the benchmark communication blueprint for future public-private skilling partnerships."
       ],
-      lessons: [
+      "lessons": [
         "Credibility is enhanced, not diminished, by publishing precise, honest numbers rather than inflated marketing estimates.",
         "Visual proof of female candidates operating computers and working on assembly lines carries unmatched narrative conviction."
       ],
-      businessImpact: "Established the organization as a gold standard in transparent CSR execution, leading directly to project renewals and expanded funding mandates for subsequent rural skill centers."
+      "businessImpact": "Established the organization as a gold standard in transparent CSR execution, leading directly to project renewals and expanded funding mandates for subsequent rural skill centers.",
+      "researchInsights": [
+        "Audit of grassroots CSR programmes showed that inflated or vague placement claims quickly erode trust with government auditors and enterprise sponsors.",
+        "Visual evidence of trainees actively operating computers and working on assembly lines carried far stronger credibility than written summary decks alone."
+      ],
+      "myRole": "Led communication strategy, on-ground field documentation in Ranchi, multi-angle video interviews, CSR progress reporting, and cross-functional alignment across local centre teams and corporate leadership.",
+      "scopeBreakdown": {
+        "personal": [
+          "Planned and directed the transparent reporting framework separating trained candidates (121) from verified job placements (~85).",
+          "Travelled on-site to Ranchi to shoot trainee, instructor, and employer interviews and assemble the documentary recap film.",
+          "Created CSR progress reports and LinkedIn impact stories for corporate and institutional audiences."
+        ],
+        "team": [
+          "Local mobilisation and training teams managed classroom delivery, candidate attendance, and employer placement drives across 4 batches.",
+          "Site operations teams coordinated infrastructure readiness across centres in Jharkhand, Bihar, and Rajasthan (Ulehri)."
+        ],
+        "organizational": "Established transparent impact reporting standards praised by SECI auditors and strengthened institutional renewals."
+      }
     }
   },
   {
-    id: "employ-india-connect-webinar",
-    slug: "employ-india-connect-webinar",
-    title: "Employ India Connect Webinar",
-    subtitle: "Orchestrating a High-Volume Digital Leadership Event from Ground Zero",
-    category: "Campaign Strategy & Digital Event",
-    organization: "Vision India Services",
-    date: "Dec 20, 2025",
-    heroGradient: "from-emerald-700 via-teal-800 to-slate-900",
-    image: "/images/projects/employ-india.svg",
-    metrics: [
-      { label: "Live Attendees", value: "850+" },
-      { label: "Lead Pipeline", value: "Multi-Channel" },
-      { label: "Keynote Speaker", value: "Sandeep Chatterjee" },
-      { label: "Feedback Rating", value: "4.8 / 5.0" }
+    "id": "employ-india-connect-webinar",
+    "slug": "employ-india-connect-webinar",
+    "title": "Employ India Connect Webinar",
+    "subtitle": "Orchestrating a High-Volume Digital Leadership Event from Ground Zero",
+    "category": "Campaign Strategy & Digital Event",
+    "organization": "Vision India Services",
+    "date": "Dec 20, 2025",
+    "heroGradient": "from-emerald-700 via-teal-800 to-slate-900",
+    "image": "/images/projects/employ-india.svg",
+    "metrics": [
+      {
+        "label": "Live Attendees",
+        "value": "850+"
+      },
+      {
+        "label": "Lead Pipeline",
+        "value": "Multi-Channel"
+      },
+      {
+        "label": "Keynote Speaker",
+        "value": "Sandeep Chatterjee"
+      },
+      {
+        "label": "Feedback Rating",
+        "value": "4.8 / 5.0"
+      }
     ],
-    sections: {
-      challenge: "The corporate skilling and placement division required a high-credibility forum to engage both corporate HR leaders and ambitious professionals simultaneously, without resorting to expensive third-party webinar aggregation agencies.",
-      context: "Digital attention spans are fragmented. Standard recruitment webinars suffer high drop-off rates and poor live attendance conversion (industry average live attendance sits below 28% of registered users).",
-      strategy: [
+    "sections": {
+      "challenge": "The corporate skilling and placement division required a high-credibility forum to engage both corporate HR leaders and ambitious professionals simultaneously, without resorting to expensive third-party webinar aggregation agencies.",
+      "context": "Digital attention spans are fragmented. Standard recruitment webinars suffer high drop-off rates and poor live attendance conversion (industry average live attendance sits below 28% of registered users).",
+      "strategy": [
         "Secured marquee keynote presence with industry thought leader Sandeep Chatterjee to establish immediate authority.",
         "Architected an omnichannel registration funnel combining targeted LinkedIn outreach, email drip sequences, and WhatsApp reminders.",
         "Segmented promotional messaging: Strategic workforce agility for corporate HRs vs. Career growth frameworks for professionals."
       ],
-      execution: [
+      "execution": [
         "Custom landing page built for rapid loading and instant calendar (.ics) injection.",
         "7-day countdown content sprint on LinkedIn featuring short teaser video snippets.",
         "Live interaction facilitation during the broadcast with curated Q&A moderation to sustain active viewer retention."
       ],
-      results: [
+      "results": [
         "Surpassed registration milestone with 850+ live participants joining across the broadcast.",
         "Generated dozens of enterprise inbound inquiries for corporate staffing and skilling mandates.",
         "Retained an unprecedented 78% average watch-time throughout the 60-minute session."
       ],
-      lessons: [
+      "lessons": [
         "Speaker credibility is the single largest lever for high live attendance conversion.",
         "Automated WhatsApp reminders sent 15 minutes prior to broadcast boosted turn-up rate by 34%."
       ],
-      businessImpact: "Proved that internal digital marketing capabilities can outperform costly third-party event aggregators while building an owned, proprietary database of 850+ high-intent corporate and career leads."
+      "businessImpact": "Proved that internal digital marketing capabilities can outperform costly third-party event aggregators while building an owned, proprietary database of 850+ high-intent corporate and career leads.",
+      "researchInsights": [
+        "Benchmark review showed recruitment webinars suffer high registration-to-attendance drop-off (often below 28% live turnout) without active pre-event reminders.",
+        "Corporate HR leaders and jobseekers respond to different value propositions, requiring segmented pre-event messaging."
+      ],
+      "myRole": "Owned end-to-end campaign architecture, speaker positioning, landing page & registration funnel build, 7-day LinkedIn teaser sprint, WhatsApp reminder flow, and live broadcast moderation.",
+      "scopeBreakdown": {
+        "personal": [
+          "Architected the registration funnel, segmented messaging (corporate HR agility vs. career growth), and custom landing page with instant calendar (.ics) invites.",
+          "Produced and ran the 7-day LinkedIn countdown video sprint and automated 15-minute pre-broadcast WhatsApp reminders.",
+          "Moderated live Q&A during the broadcast to sustain audience retention."
+        ],
+        "team": [
+          "Leadership & keynote speaker (Sandeep Chatterjee) delivered executive insights and industry credibility.",
+          "Internal business development and staffing teams followed up on inbound enterprise enquiries post-webinar."
+        ],
+        "organizational": "Delivered 850+ live attendees with 78% average watch-time across 60 minutes without third-party webinar aggregator fees."
+      }
     }
   },
   {
-    id: "greencall-hrms-seo-strategy",
-    slug: "greencall-hrms-seo-strategy",
-    title: "GreenCall HRMS Organic Search Architecture",
-    subtitle: "Targeting High-Intent B2B Compliance Queries to Build a Self-Sustaining Inbound Lead Pipeline",
-    category: "Technical SEO & B2B Web",
-    organization: "GreenCall",
-    date: "2024",
-    heroGradient: "from-teal-700 via-cyan-800 to-slate-900",
-    image: "/images/projects/greencall-seo.svg",
-    metrics: [
-      { label: "Organic Reach", value: "+120% Lift" },
-      { label: "Target Sector", value: "HR Automation" },
-      { label: "Core Keywords", value: "Top 5 Rankings" },
-      { label: "Conversion Rate", value: "3.4%" }
+    "id": "greencall-hrms-seo-strategy",
+    "slug": "greencall-hrms-seo-strategy",
+    "title": "GreenCall HRMS Organic Search Architecture",
+    "subtitle": "Targeting High-Intent B2B Compliance Queries to Build a Self-Sustaining Inbound Lead Pipeline",
+    "category": "Technical SEO & B2B Web",
+    "organization": "GreenCall",
+    "date": "2024",
+    "heroGradient": "from-teal-700 via-cyan-800 to-slate-900",
+    "image": "/images/projects/greencall-seo.svg",
+    "metrics": [
+      {
+        "label": "Organic Reach",
+        "value": "+120% Lift"
+      },
+      {
+        "label": "Target Sector",
+        "value": "HR Automation"
+      },
+      {
+        "label": "Core Keywords",
+        "value": "Top 5 Rankings"
+      },
+      {
+        "label": "Conversion Rate",
+        "value": "3.4%"
+      }
     ],
-    sections: {
-      challenge: "Breaking through the noise in the crowded B2B HRMS market against well-funded incumbents with massive advertising budgets.",
-      context: "Indian SMEs and HR leaders search for very specific regulatory and operational solutions: 'statutory PF compliance automation', 'geo-fenced mobile attendance', and 'payroll software for factories'.",
-      strategy: [
+    "sections": {
+      "challenge": "Breaking through the noise in the crowded B2B HRMS market against well-funded incumbents with massive advertising budgets.",
+      "context": "Indian SMEs and HR leaders search for very specific regulatory and operational solutions: 'statutory PF compliance automation', 'geo-fenced mobile attendance', and 'payroll software for factories'.",
+      "strategy": [
         "Pioneered a semantic keyword matrix addressing compliance pain points rather than generic software features.",
         "Restructured website taxonomy to create distinct product landing pages for attendance, payroll, compliance, and asset management.",
         "Implemented rigorous technical SEO: canonical tagging, structured JSON-LD schemas, and fast Core Web Vitals."
       ],
-      execution: [
+      "execution": [
         "Rewrote all landing page copy with benefit-first H1s, scannable subheadings, and clear demo request forms.",
         "Published comprehensive statutory compliance guides explaining EPF, ESI, and Professional Tax calculations.",
         "Optimized internal linking structures to funnel organic blog traffic into high-converting product demo pages."
       ],
-      results: [
+      "results": [
         "Achieved first-page Google rankings for dozens of high-intent enterprise HR search queries.",
         "Delivered a sustained 120% lift in non-paid organic impressions over 6 months.",
         "Decreased reliance on paid search campaigns while maintaining a predictable weekly demo pipeline."
       ],
-      lessons: [
+      "lessons": [
         "High-intent informational queries convert at nearly double the rate of broad category searches.",
         "Clear, unbloated copy that addresses HR managers' daily compliance anxiety wins the sale."
       ],
-      businessImpact: "Transformed an unindexed website into a self-sustaining inbound pipeline engine, saving significant marketing capital while demonstrating measurable SEO leadership."
+      "businessImpact": "Transformed an unindexed website into a self-sustaining inbound pipeline engine, saving significant marketing capital while demonstrating measurable SEO leadership.",
+      "researchInsights": [
+        "Keyword research showed Indian SMEs and factory HR buyers search for specific statutory pain points ('EPF/ESI compliance automation', 'geo-fenced attendance') rather than generic 'HRMS software' terms.",
+        "Competitors relied heavily on paid ads while leaving technical compliance guides under-served in organic search."
+      ],
+      "myRole": "Led the technical SEO audit, semantic keyword matrix, taxonomy restructuring, landing page copywriting, JSON-LD schema implementation, and statutory guide content architecture.",
+      "scopeBreakdown": {
+        "personal": [
+          "Built the compliance-focused keyword matrix and restructured product landing pages (attendance, payroll, compliance, asset management).",
+          "Wrote benefit-first product copy, statutory guides (EPF, ESI, Professional Tax), and internal linking funnels.",
+          "Implemented canonical tags, JSON-LD schema, and Core Web Vitals hygiene."
+        ],
+        "team": [
+          "Product and web engineering stakeholders supported deployment and demo-form routing.",
+          "Sales team handled inbound product demo requests generated from organic pages."
+        ],
+        "organizational": "Delivered a +120% lift in non-paid organic impressions over 6 months and top-5 rankings on high-intent HR compliance queries."
+      }
     }
   }
 ];
