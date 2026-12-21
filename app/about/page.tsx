@@ -159,11 +159,10 @@ export default function AboutPage() {
       {/* 1. HERO SECTION WITH STICKY PHOTO & EMBEDDED OPERATING PHILOSOPHY */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
         
-        {/* Left Column: Sticky Photo & Current Role Card */}
+        {/* Left Column: Sticky Photo & Most Recent Role */}
         <div className="lg:col-span-5 lg:sticky lg:top-24 self-start flex justify-center">
           <div className="relative w-full max-w-sm sm:max-w-md">
-            <div className="absolute -inset-4 bg-gradient-to-tr from-primary-600/20 to-teal-400/20 rounded-3xl blur-2xl -z-10" />
-            <div className="rounded-2xl p-3 bg-white dark:bg-[#212428] border border-gray-200 dark:border-gray-800 shadow-inbio dark:shadow-inbio-dark">
+            <div className="rounded-2xl p-3 bg-white dark:bg-[#1E293B] border border-slate-200 dark:border-slate-700 shadow-inbio dark:shadow-inbio-dark">
               <div className="relative w-full h-[380px] sm:h-[430px] rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800">
                 <Image
                   src="/images/deepanshu.webp"
@@ -274,46 +273,40 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="space-y-4">
-              <div className="rounded-2xl bg-white dark:bg-[#212428] border border-gray-100 dark:border-gray-800 p-6 shadow-inbio dark:shadow-inbio-dark space-y-2.5">
+            <div className="divide-y divide-slate-200 dark:divide-slate-800 border-t border-b border-slate-200 dark:border-slate-800">
+              <div className="py-5 space-y-2">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-primary-100 dark:bg-primary-950/60 text-primary-600 dark:text-primary-400 flex items-center justify-center flex-shrink-0">
-                    <Zap className="w-5 h-5" />
-                  </div>
+                  <span className="text-xs font-bold text-primary-600 dark:text-primary-400">01</span>
                   <h3 className="text-base font-bold font-heading text-gray-900 dark:text-white">
-                    Tactile Execution Over Pure Theory
+                    Execution Grounded in Production Reality
                   </h3>
                 </div>
-                <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                  Having spent years editing raw footage, running CMS portals, and crafting copy on deadline, I manage creative and marketing teams with practical empathy. I know what is feasible, how long it takes, and how to eliminate production bottlenecks.
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed pl-7">
+                  Having spent years editing footage, running CMS portals, and publishing on deadline, I plan campaigns with practical knowledge of timelines, crew constraints, and production quality.
                 </p>
               </div>
 
-              <div className="rounded-2xl bg-white dark:bg-[#212428] border border-gray-100 dark:border-gray-800 p-6 shadow-inbio dark:shadow-inbio-dark space-y-2.5">
+              <div className="py-5 space-y-2">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center flex-shrink-0">
-                    <Target className="w-5 h-5" />
-                  </div>
+                  <span className="text-xs font-bold text-primary-600 dark:text-primary-400">02</span>
                   <h3 className="text-base font-bold font-heading text-gray-900 dark:text-white">
-                    Commercial Value Over Vanity Metrics
+                    Business Outcomes Over Vanity Metrics
                   </h3>
                 </div>
-                <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                  Likes and impressions mean nothing if they don&apos;t build pipeline, lower CAC, or elevate enterprise brand authority. My MBA grounding at Jindal Global Business School ensures every marketing rupee spent connects to business health.
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed pl-7">
+                  Reach and impressions matter only when they support brand credibility, qualified inquiries, or customer acquisition. My MBA coursework at Jindal Global Business School reinforces connecting marketing spend to commercial goals.
                 </p>
               </div>
 
-              <div className="rounded-2xl bg-white dark:bg-[#212428] border border-gray-100 dark:border-gray-800 p-6 shadow-inbio dark:shadow-inbio-dark space-y-2.5">
+              <div className="py-5 space-y-2">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center flex-shrink-0">
-                    <Globe2 className="w-5 h-5" />
-                  </div>
+                  <span className="text-xs font-bold text-primary-600 dark:text-primary-400">03</span>
                   <h3 className="text-base font-bold font-heading text-gray-900 dark:text-white">
-                    Multi-Brand Agility &amp; Scalability
+                    Repeatable Systems Across Multiple Brands
                   </h3>
                 </div>
-                <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                  Concurrently managing 12+ brands across skilling, B2B SaaS, CSR, and employer branding requires modular, repeatable frameworks. I build centralized editorial engines and distribution systems that deliver consistent quality across diverse market segments.
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed pl-7">
+                  Managing 12+ brands across skilling, B2B SaaS, CSR, and employer branding requires clear editorial and distribution systems so standards stay consistent across distinct audiences.
                 </p>
               </div>
             </div>
@@ -346,7 +339,7 @@ export default function AboutPage() {
                   : "border-primary-400 dark:border-primary-600"
               }`}>
                 {item.isCurrent && (
-                  <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-white" />
                 )}
               </div>
 
@@ -696,10 +689,10 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 6. EXECUTIVE OUTREACH CTA */}
-      <section className="rounded-3xl bg-gradient-to-r from-gray-900 via-[#1E242C] to-slate-900 text-white p-10 sm:p-14 text-center space-y-6 shadow-2xl relative overflow-hidden border border-gray-800">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-emerald-950/80 text-emerald-400 border border-emerald-800/80">
-          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+      {/* 6. OUTREACH CTA */}
+      <section className="rounded-3xl bg-[#111827] text-white p-10 sm:p-14 text-center space-y-6 shadow-xl relative overflow-hidden border border-slate-800">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-950/80 text-blue-300 border border-blue-800/80">
+          <span className="w-2 h-2 rounded-full bg-blue-400" />
           <span>Open to Marketing Manager and Senior Marketing opportunities.</span>
         </div>
 

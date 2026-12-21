@@ -34,11 +34,8 @@ export function WhatsAppButton() {
         onClick={() => trackEvent("whatsapp_click", { link_url: whatsappUrl, content_name: "floating_whatsapp_button" })}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
-        className="relative flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-white shadow-xl hover:shadow-emerald-500/50 hover:scale-110 active:scale-95 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-emerald-400/40"
+        className="relative flex items-center justify-center w-13 h-13 p-3.5 rounded-full bg-[#25D366] text-white shadow-lg hover:scale-105 active:scale-95 transition-transform duration-200 focus:outline-none focus:ring-4 focus:ring-blue-400/40"
       >
-        {/* Subtle Ping Pulse Ring */}
-        <span className="absolute inline-flex h-full w-full rounded-full bg-[#25D366] opacity-30 animate-ping -z-10" />
-
         {/* WhatsApp Icon SVG */}
         <svg
           className="w-7 h-7 fill-current"

@@ -41,7 +41,7 @@ export function Navbar() {
           href="/" 
           className="flex items-center gap-3 group flex-shrink-0"
         >
-          <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-primary-700 via-primary-600 to-emerald-400 flex items-center justify-center text-white font-heading font-bold text-sm tracking-wider shadow-md group-hover:scale-105 transition-transform duration-300">
+          <div className="w-10 h-10 rounded-full bg-[#111827] dark:bg-[#2563EB] flex items-center justify-center text-white font-heading font-bold text-sm tracking-wider shadow-sm group-hover:bg-[#2563EB] transition-colors duration-300">
             {profileData.monogram}
           </div>
           <span className="font-heading font-bold text-lg text-gray-900 dark:text-white tracking-tight whitespace-nowrap">

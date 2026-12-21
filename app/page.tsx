@@ -78,9 +78,6 @@ export default function HomePage() {
 
       {/* HERO SECTION */}
       <section className="relative overflow-hidden pt-8 pb-16 lg:pt-14 lg:pb-24">
-        {/* Subtle dot grid bg */}
-        <div className="absolute inset-0 bg-[radial-gradient(#CBD5E1_1px,transparent_1px)] dark:bg-[radial-gradient(#2D3139_1px,transparent_1px)] [background-size:24px_24px] opacity-40 pointer-events-none" />
-
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             
@@ -142,25 +139,21 @@ export default function HomePage() {
             {/* Right Photo Column (5 Cols) */}
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative w-full max-w-md">
-                
-                {/* Decorative background glow */}
-                <div className="absolute -inset-4 bg-gradient-to-tr from-primary-500/20 to-teal-400/20 rounded-3xl blur-2xl -z-10" />
-
                 {/* Photo Frame */}
-                <div className="relative rounded-2xl p-3 bg-white dark:bg-[#212428] border border-gray-200 dark:border-gray-800 shadow-inbio dark:shadow-inbio-dark">
-                  <div className="relative w-full h-[430px] sm:h-[480px] rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800">
+                <div className="relative rounded-2xl p-3 bg-white dark:bg-[#1E293B] border border-slate-200 dark:border-slate-700 shadow-inbio dark:shadow-inbio-dark">
+                  <div className="relative w-full h-[430px] sm:h-[480px] rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800">
                     <Image
                       src="/images/deepanshu.webp"
                       alt="Deepanshu Kainthola — Integrated Marketing & Brand Growth Professional"
                       fill
                       priority
-                      className="object-cover object-top hover:scale-105 transition-transform duration-500"
+                      className="object-cover object-top"
                     />
                   </div>
 
-                  {/* Floating Availability Badge */}
-                  <div className="absolute -bottom-4 -left-4 sm:bottom-6 sm:-left-6 bg-white dark:bg-[#1E2125] border border-gray-200 dark:border-gray-700/80 rounded-xl px-4 py-3 shadow-lg flex items-center gap-3 z-20">
-                    <div className="w-3 h-3 rounded-full bg-emerald-500 animate-ping" />
+                  {/* Availability Badge */}
+                  <div className="absolute -bottom-4 -left-4 sm:bottom-6 sm:-left-6 bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 shadow-md flex items-center gap-3 z-20">
+                    <div className="w-2.5 h-2.5 rounded-full bg-primary-600" />
                     <div>
                       <p className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">
                         Status
@@ -572,15 +565,15 @@ export default function HomePage() {
 
       {/* FINAL CTA SECTION */}
       <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl bg-gradient-to-r from-gray-900 via-[#1E242C] to-slate-900 text-white p-10 sm:p-16 text-center space-y-6 shadow-2xl relative overflow-hidden border border-gray-800">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-emerald-950/80 text-emerald-400 border border-emerald-800/80">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+        <div className="rounded-3xl bg-[#111827] text-white p-10 sm:p-16 text-center space-y-6 shadow-xl relative overflow-hidden border border-slate-800">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-950/80 text-blue-300 border border-blue-800/80">
+            <span className="w-2 h-2 rounded-full bg-blue-400" />
             <span>Open to Marketing Manager and Senior Marketing opportunities.</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading tracking-tight max-w-2xl mx-auto text-white">
             Ready to Accelerate Your{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-emerald-200">
+            <span className="text-blue-400">
               Marketing &amp; Brand Growth?
             </span>
           </h2>
