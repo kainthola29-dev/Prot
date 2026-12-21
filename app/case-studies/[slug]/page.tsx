@@ -105,7 +105,7 @@ export default function CaseStudyDetailPage({ params }: Props) {
             <span>{cs.category}</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading tracking-tight leading-tight text-white">
             {cs.title}
           </h1>
 
