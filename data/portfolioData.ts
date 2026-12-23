@@ -719,7 +719,7 @@ export const projectsData: ProjectItem[] = [
       {
         "url": "https://www.youtube.com/watch?v=Dmm2BF-5Cjw",
         "title": "Palliative Care: Improving Survivorship & Quality of Life",
-        "caption": "In-depth clinical dialogue with Dr. Sharmin addressing palliative oncology, pain management, and holistic patient survivorship. Produced, sound-engineered, and published to Denvax YouTube and social channels.",
+        "caption": "In-depth clinical dialogue with Dr. Sharmin addressing palliative oncology, pain management, and long-term patient survivorship. Produced, sound-engineered, and published to Denvax YouTube and social channels.",
         "aspectRatio": "16:9"
       }
     ],
@@ -1236,7 +1236,7 @@ export const projectsData: ProjectItem[] = [
       }
     ],
     "overview": {
-      "context": "As education transitioned online in 2020, Helios Educore needed structured digital channels, seamless web portal maintenance, and engaging educational video modules to support students preparing for competitive entrance examinations.",
+      "context": "As education transitioned online in 2020, Helios Educore needed structured digital channels, reliable web portal maintenance, and engaging educational video modules to support students preparing for competitive entrance examinations.",
       "objective": "Build consistent digital content workflows, optimize the official website for student inquiries, and produce high-retention video study sessions.",
       "role": "Digital Content Manager — managed official digital portals, created educational video modules, handled digital marketing creatives, and tracked student engagement metrics.",
       "strategy": [
@@ -1252,7 +1252,7 @@ export const projectsData: ProjectItem[] = [
       "results": [
         "Built a robust digital library of recorded lectures that enhanced student retention and course satisfaction.",
         "Increased organic website traffic and student enrollment inquiries through educational content discovery.",
-        "Ensured seamless digital operations and rapid updates during peak entrance exam counseling windows."
+        "Maintained smooth digital operations and rapid updates during peak entrance exam counseling windows."
       ],
       "lessons": [
         "In educational content, clean audio and legible graphics are far more important than complex visual effects. Students value clear teaching above all else."
@@ -1329,7 +1329,7 @@ export const projectsData: ProjectItem[] = [
         "Supervised executive messaging, townhall broadcasts, and corporate presentations for government and enterprise partners."
       ],
       "results": [
-        "Elevated corporate LinkedIn reach, generating genuine engagement from enterprise HR heads and industry peers.",
+        "Grew corporate LinkedIn reach, generating genuine engagement from enterprise HR heads and industry peers.",
         "Strengthened company reputation as a transparent, employee-first workforce partner.",
         "Built a reusable archive of authentic brand stories that serve client pitches and annual stakeholder reports."
       ],
@@ -1844,11 +1844,11 @@ export const caseStudiesData: CaseStudyItem[] = [
       }
     ],
     "sections": {
-      "challenge": "Establishing and inaugurating physical skill development centres across challenging multi-state geographies (including Bihar, Rajasthan's Ulehri, and Ranchi, Jharkhand) required seamless site-readiness alignment, local vendor coordination, and community mobilization under date-locked government and corporate timelines.",
+      "challenge": "Establishing and inaugurating physical skill development centres across challenging multi-state geographies (including Bihar, Rajasthan's Ulehri, and Ranchi, Jharkhand) required tight site-readiness coordination, local vendor coordination, and community mobilization under date-locked government and corporate timelines.",
       "context": "Rapid facility expansion demands rigorous operational coordination between central leadership, local site engineers, signage fabricators, and regional mobilization teams to guarantee Day-1 launch readiness.",
       "strategy": [
         "Standardized Centre Launch Readiness: Developed a repeatable opening checklist covering facade branding, internal facility signage, audio-visual readiness, and local protocol alignment.",
-        "Multi-State Ground Coordination: Orchestrated launch preparations across centres in Bihar, Rajasthan's Ulehri, and Ranchi (Jharkhand).",
+        "Multi-State Ground Coordination: Coordinated launch preparations across centres in Bihar, Rajasthan's Ulehri, and Ranchi (Jharkhand).",
         "High-Footfall Mobilization: Partnered with local community leaders, district administration, and field mobilizers to drive opening day candidate turnout.",
         "Evidence-Backed Media Coverage: Documented verified training batches and high-impact placement milestones for corporate and CSR stakeholders."
       ],
@@ -1891,7 +1891,7 @@ export const caseStudiesData: CaseStudyItem[] = [
     "id": "employ-india-connect-webinar",
     "slug": "employ-india-connect-webinar",
     "title": "Employ India Connect Webinar",
-    "subtitle": "Orchestrating a High-Volume Digital Leadership Event from Ground Zero",
+    "subtitle": "Running a High-Volume Digital Leadership Event In-House",
     "category": "Campaign Strategy & Digital Event",
     "organization": "Vision India Services",
     "date": "Dec 20, 2025",
@@ -3016,7 +3016,7 @@ export const articlesData: ArticleItem[] = [
         "heading": "Build Quality, Bowens Mount & The Tilt-Knob Reality Check",
         "paragraphs": [
           "Out of the box, the Digitek DCL-150WBC feels surprisingly rugged for a light that retails between ₹13,000 and ₹15,500. The front barrel and mount assembly are cast metal, while the rear housing is durable industrial plastic designed with generous heat dissipation vents. Weighing roughly 2.2 kg, it is portable enough to toss into an equipment duffle bag for field shoots, yet substantial enough to feel like a serious production head.",
-          "The best design decision Digitek made is sticking with a **universal Bowens mount**. Proprietary mini-mounts on compact lights force you into buying overpriced brand-specific modifiers. With a standard Bowens ring, I have seamlessly mounted my Godox 90cm quick-setup parabolic softbox, a 65cm lantern globe modifier for room fill, snoots for hair highlights, and standard metal reflectors with barn doors. Everything locks into place with a reassuring metal click.",
+          "The best design decision Digitek made is sticking with a **universal Bowens mount**. Proprietary mini-mounts on compact lights force you into buying overpriced brand-specific modifiers. With a standard Bowens ring, I have mounted my Godox 90cm quick-setup parabolic softbox, a 65cm lantern globe modifier for room fill, snoots for hair highlights, and standard metal reflectors with barn doors. Everything locks into place with a reassuring metal click.",
           "Now for the honest criticism that sponsored YouTube reviews conveniently skip: **the plastic tilt-lock ratchet knob**. When you mount a deep, front-heavy 90cm or 120cm softbox with a fabric grid, the center of gravity shifts forward. If you do not tighten the ratchet knob with serious force, the light head has a tendency to slowly nod downward mid-take. It holds firmly once cranked tight, but the ratchet handle should have been all-metal with a larger rosette grip. Furthermore, **never mount this 150W unit on a cheap ₹800 aluminum light stand**. It demands a sturdy, air-cushioned light stand or a heavy C-stand with at least one sandbag at the base."
         ]
       },
@@ -3093,7 +3093,7 @@ export const articlesData: ArticleItem[] = [
       "priceRange": "₹12,999 – ₹15,499",
       "pros": [
         "Full 3000K–6500K bi-color temperature control with smooth 0-100% dimming",
-        "Universal Bowens mount fits Godox, Aputure, and third-party softboxes seamlessly",
+        "Universal Bowens mount fits Godox, Aputure, and third-party softboxes cleanly",
         "High CRI 96+ / TLCI 97+ rendering keeps skin tones natural without green/magenta shadow cast",
         "Whisper-quiet fan profile under 80% output safe for sensitive interview lavalier mics",
         "Dedicated 2.4GHz physical remote included in the box with quick 25/50/75/100% preset buttons"
@@ -3189,7 +3189,7 @@ export const articlesData: ArticleItem[] = [
           "With the USB-C port on the iPhone 16, you are no longer limited by slow Lightning transfers or running out of internal phone storage mid-shoot.",
           "Inside the Blackmagic app, you can select **Apple Log** color space and record in **Apple ProRes 422HQ**. Because ProRes produces massive video files (around 5 to 6 GB per minute in 4K), recording to internal phone memory is impractical.",
           "Instead, I connect a [Samsung T7 1TB Portable SSD](https://link.amazon/B01JPQQgF) (currently priced at ₹24,599 on Amazon India) directly into the iPhone's bottom USB-C port. The Blackmagic app immediately detects the external drive and routes all recorded video directly onto the SSD.",
-          "Apple Log preserves highlight detail in bright display fixtures and shadow detail in dark clothing that standard Rec.709 video permanently clips. In post-production, applying the official Apple Log-to-Rec.709 conversion LUT gives you a clean, filmic starting point with organic skin tones that cut seamlessly alongside full-size mirrorless footage.",
+          "Apple Log preserves highlight detail in bright display fixtures and shadow detail in dark clothing that standard Rec.709 video permanently clips. In post-production, applying the official Apple Log-to-Rec.709 conversion LUT gives you a clean, filmic starting point with organic skin tones that match cleanly alongside full-size mirrorless footage.",
           "When the shoot wraps, there is no waiting for two hours of wireless AirDrop transfers. You simply unplug the Samsung T7 from the phone, plug it straight into your editing computer, and begin cutting your timeline immediately."
         ]
       },
@@ -3311,7 +3311,7 @@ export const articlesData: ArticleItem[] = [
         "paragraphs": [
           "The biggest flaw of standard smartphone video is macro-blocking: when the camera moves quickly past complex textures like tree leaves, crowd faces, or intricate fabric patterns, the low bitrate compression turns the frame into blurry mush.",
           "Inside Open Camera's video settings, you can override the standard 20 Mbps bitrate and force the encoder to record at 100 Mbps or even 150 Mbps. Suddenly, fast-moving gimbal pans retain crisp foliage, water ripples, and textural clarity that withstand post-production color adjustments.",
-          "Pairing this bitrate bump with uncompressed 48 kHz stereo audio via an external wireless lapel mic elevates an Android phone into a legitimate broadcast reporting rig."
+          "Pairing this bitrate bump with uncompressed 48 kHz stereo audio via an external wireless lapel mic turns an Android phone into a legitimate broadcast reporting rig."
         ]
       },
       {
@@ -3354,7 +3354,8 @@ export const articlesData: ArticleItem[] = [
       ],
       "affiliateUrl": "https://amazon.in/dp/B08DFL3DWF?tag=deepanshukainthola-21",
       "buttonText": "Check Current Price on Amazon India"
-    }
+    },
+    "imageAlt": "DJI Osmo Mobile 4 and Open Camera field production guide by Deepanshu Kainthola"
   },
   {
     "id": "canon-700d-manual-exposure",
@@ -3457,7 +3458,8 @@ export const articlesData: ArticleItem[] = [
       ],
       "affiliateUrl": "https://amazon.in/dp/B00X8MRBCW?tag=deepanshukainthola-21",
       "buttonText": "Check Current Price on Amazon India"
-    }
+    },
+    "imageAlt": "Canon 700D manual exposure guide for video and photo shoots by Deepanshu Kainthola"
   },
   {
     "id": "lighting-ethnic-wear-fashion-shoots",
@@ -3468,7 +3470,7 @@ export const articlesData: ArticleItem[] = [
     "date": "Mar 2025",
     "excerpt": "Direct production insights from shooting luxury female ethnic wear at Meena Bazaar: managing metallic reflection, eliminating catalog color mismatch, and lighting delicate embroidery.",
     "gradient": "from-pink-950 via-rose-900 to-neutral-950",
-    "image": "/images/insights/ethnic-wear-lighting.svg",
+    "image": "/images/projects/meena-bazaar-fashion-films.webp",
     "quote": "If your lighting changes a royal peacock blue saree into standard teal on screen, your e-commerce client will face a 30% product return rate. In fashion video, color accuracy is commercial survival.",
     "toc": [
       {
@@ -3546,7 +3548,8 @@ export const articlesData: ArticleItem[] = [
       "Custom in-camera white balance calibration is essential to prevent costly color-mismatch product returns.",
       "Dialing bi-color lights to 4400K–4600K creates flattering warmth for Indian skin tones and festive attire.",
       "Shooting at 50/60fps allows 40% slow-motion playback that showcases fabric drape and movement in vertical reels."
-    ]
+    ],
+    "imageAlt": "Ethnic wear retail campaign lighting and video production at Meena Bazaar by Deepanshu Kainthola"
   },
   {
     "id": "directing-healthcare-doctor-videos",
@@ -3557,7 +3560,7 @@ export const articlesData: ArticleItem[] = [
     "date": "Jul 2025",
     "excerpt": "Field lessons from Denvax: interviewing senior oncologists between consultations, structuring patient survivor narratives, and upholding strict medical ethics on digital channels.",
     "gradient": "from-teal-950 via-emerald-900 to-neutral-950",
-    "image": "/images/insights/healthcare-doctor-video.svg",
+    "image": "/images/projects/the-denvax-clinic-cancer-immunotherapy.webp",
     "quote": "A patient facing a cancer diagnosis does not want flashy cinematic transitions or dramatic sound effects. They want calm, transparent, and authoritative answers to their most terrifying questions.",
     "toc": [
       {
@@ -3632,7 +3635,8 @@ export const articlesData: ArticleItem[] = [
       "Fast, compact lighting kits are non-negotiable when filming busy doctors inside working clinic rooms.",
       "Encourage medical experts to use relatable analogies rather than dense Latin terminology.",
       "Real patient survivor stories need respectful, quiet editing—let human resilience speak without artificial melodrama."
-    ]
+    ],
+    "imageAlt": "Healthcare doctor interview and patient education video production for Denvax Clinics by Deepanshu Kainthola"
   },
   {
     "id": "newsroom-production-tight-deadlines",
@@ -3715,7 +3719,8 @@ export const articlesData: ArticleItem[] = [
       "Directional dynamic microphones and wind protection are mandatory when shooting on unpredictable city streets.",
       "Standardized video editing templates and asset libraries save dozens of minutes per video project.",
       "Understanding camera operation in the field makes you a dramatically faster and more decisive video editor."
-    ]
+    ],
+    "imageAlt": "Newsroom video production workflow under tight editorial deadlines by Deepanshu Kainthola"
   },
   {
     "id": "why-marketing-teams-confuse-activity-with-strategy",
@@ -3890,7 +3895,8 @@ export const articlesData: ArticleItem[] = [
       "Highlight transparent salary figures, plant locations, and fee-free assurances directly on primary ad thumbnails.",
       "Automated conversational WhatsApp funnels reduce application completion friction from minutes to seconds.",
       "Connecting applicants with regional recruiters within 24 hours is the single greatest lever to boost interview attendance."
-    ]
+    ],
+    "imageAlt": "Vernacular WhatsApp funnels for blue-collar recruitment in India by Deepanshu Kainthola"
   },
   {
     "id": "b2b-saas-compliance-seo-strategy",
@@ -3974,7 +3980,8 @@ export const articlesData: ArticleItem[] = [
       "Provide actionable calculation templates and legal breakdowns that solve real HR headaches immediately.",
       "Use contextual callouts inside compliance guides to bridge educational intent with commercial product demos.",
       "A fast, technically sound website architecture allows search engines to pass topical authority across all product landing pages."
-    ]
+    ],
+    "imageAlt": "B2B SaaS compliance SEO architecture case breakdown by Deepanshu Kainthola"
   },
   {
     "id": "how-i-use-ai-in-daily-marketing-workflow",
@@ -4097,7 +4104,7 @@ export const articlesData: ArticleItem[] = [
     "category": "Business & Leadership",
     "readTime": "8 min read",
     "date": "Jun 2026",
-    "excerpt": "Bridging Mass Communication storytelling with business school rigor: how understanding unit economics, P&L ownership, and consumer psychology elevates creative production into enterprise leadership.",
+    "excerpt": "What happens when mass communication experience meets business school frameworks: connecting unit economics, budget accountability, and customer insight to real marketing work.",
     "gradient": "from-slate-900 via-stone-900 to-neutral-950",
     "image": "/images/insights/mba-lessons.svg",
     "quote": "A creative producer asks: 'Does this video look stunning?' A business leader asks: 'Does this visual asset shift consumer behavior, protect our margins, and generate sustainable enterprise value?' Both questions must be answered together.",
@@ -4174,7 +4181,8 @@ export const articlesData: ArticleItem[] = [
       "Understanding unit economics, LTV:CAC, and payback periods transforms creative concepts into defensible business investments.",
       "Rigorous business school frameworks provide clarity when managing complex multi-brand portfolios.",
       "The most valuable marketing leaders are hybrids who bridge ground-level production craft with executive boardroom strategy."
-    ]
+    ],
+    "imageAlt": "Lessons from Jindal Global Business School MBA applied to marketing strategy by Deepanshu Kainthola"
   }
 ];
 

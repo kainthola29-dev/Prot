@@ -48,7 +48,7 @@ export function CampaignSectionsShowcase({ sections, teamStructure }: Props) {
                 </h2>
               </div>
               <span className="text-xs text-gray-400 max-w-xs sm:text-right">
-                Orchestrated end-to-end shoot logistics, creative briefs, on-set direction, and publishing schedules.
+                Managed end-to-end shoot logistics, creative briefs, on-set direction, and publishing schedules.
               </span>
             </div>
 

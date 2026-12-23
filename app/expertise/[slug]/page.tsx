@@ -343,12 +343,12 @@ export default function ExpertiseDetailPage({ params }: Props) {
       )}
 
       {/* Bottom CTA */}
-      <section className="rounded-3xl bg-gradient-to-r from-gray-900 via-[#1E242C] to-slate-900 text-white p-10 sm:p-14 text-center space-y-6 shadow-xl border border-gray-800">
+      <section className="rounded-3xl bg-[#111827] text-white p-10 sm:p-14 text-center space-y-6 shadow-xl border border-slate-800">
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold font-heading text-white">
-          Looking for a Leader in {service.title}?
+          Looking for Experience in {service.title}?
         </h2>
-        <p className="text-gray-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
-          I bring 7.7 Years of practical execution, cross-brand orchestration, and strategic business frameworks to drive bottom-line results.
+        <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
+          I combine 7.7 Years of hands-on execution, cross-brand coordination, and practical business thinking to deliver measurable marketing outcomes.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
           <a
